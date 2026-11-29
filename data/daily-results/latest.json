@@ -1,17 +1,201 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "results": [
-    {"league": "NFL", "home_team": "Pittsburgh Steelers", "away_team": "Denver Broncos", "home_score": 27, "away_score": 5},
-    {"league": "NCAAF", "home_team": "Ole Miss Rebels", "away_team": "Mississippi State Bulldogs", "home_score": 41, "away_score": 17},
-    {"league": "NCAAF", "home_team": "Iowa Hawkeyes", "away_team": "Nebraska Cornhuskers", "home_score": 31, "away_score": 7},
-    {"league": "NCAAF", "home_team": "UTSA Roadrunners", "away_team": "Tulsa Golden Hurricane", "home_score": 28, "away_score": 22},
-    {"league": "NCAAF", "home_team": "Florida State Seminoles", "away_team": "Florida Gators", "home_score": 10, "away_score": 26},
-    {"league": "NCAAF", "home_team": "Texas A&M Aggies", "away_team": "Texas Longhorns", "home_score": 6, "away_score": 16},
-    {"league": "NCAAF", "home_team": "Wisconsin Badgers", "away_team": "Minnesota Golden Gophers", "home_score": 28, "away_score": 5},
-    {"league": "NCAAF", "home_team": "Utah Utes", "away_team": "West Virginia Mountaineers", "home_score": 52, "away_score": 28},
-    {"league": "EPL", "home_team": "Nottingham Forest", "away_team": "Chelsea", "home_score": 3, "away_score": 2},
-    {"league": "NBA", "home_team": "Toronto Raptors", "away_team": "Brooklyn Nets", "home_score": 124, "away_score": 100},
-    {"league": "NBA", "home_team": "Indiana Pacers", "away_team": "Philadelphia 76ers", "home_score": 87, "away_score": 111},
-    {"league": "NHL", "home_team": "New Jersey Devils", "away_team": "Calgary Flames", "home_score": 5, "away_score": 3}
+    {
+      "league": "NBA",
+      "home_team": "Washington Wizards",
+      "away_team": "Orlando Magic",
+      "home_score": 91,
+      "away_score": 116
+    },
+    {
+      "league": "NBA",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Brooklyn Nets",
+      "home_score": 116,
+      "away_score": 118
+    },
+    {
+      "league": "NBA",
+      "home_team": "Chicago Bulls",
+      "away_team": "Indiana Pacers",
+      "home_score": 108,
+      "away_score": 107
+    },
+    {
+      "league": "NBA",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Oklahoma City Thunder",
+      "home_score": 119,
+      "away_score": 111
+    },
+    {
+      "league": "NBA",
+      "home_team": "Houston Rockets",
+      "away_team": "Philadelphia 76ers",
+      "home_score": 131,
+      "away_score": 93
+    },
+    {
+      "league": "NHL",
+      "home_team": "Vegas Golden Knights",
+      "away_team": "Montreal Canadiens",
+      "home_score": 6,
+      "away_score": 2
+    },
+    {
+      "league": "NHL",
+      "home_team": "Buffalo Sabres",
+      "away_team": "Pittsburgh Penguins",
+      "home_score": 3,
+      "away_score": 6
+    },
+    {
+      "league": "EPL",
+      "home_team": "Leeds United",
+      "away_team": "Coventry City",
+      "home_score": 3,
+      "away_score": 0
+    },
+    {
+      "league": "EPL",
+      "home_team": "Manchester United",
+      "away_team": "Brentford",
+      "home_score": 0,
+      "away_score": 4
+    },
+    {
+      "league": "EPL",
+      "home_team": "Ipswich Town",
+      "away_team": "Aston Villa",
+      "home_score": 2,
+      "away_score": 2
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Michigan Wolverines",
+      "home_score": 45,
+      "away_score": 0
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Syracuse Orange",
+      "away_team": "Notre Dame Fighting Irish",
+      "home_score": 17,
+      "away_score": 52
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Miami (FL) Hurricanes",
+      "away_team": "Boston College Eagles",
+      "home_score": 45,
+      "away_score": 11
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "NC State Wolfpack",
+      "home_score": 35,
+      "away_score": 6
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "home_score": 24,
+      "away_score": 21
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Arkansas Razorbacks",
+      "away_team": "LSU Tigers",
+      "home_score": 10,
+      "away_score": 25
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Clemson Tigers",
+      "away_team": "South Carolina Gamecocks",
+      "home_score": 21,
+      "away_score": 17
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "Auburn Tigers",
+      "home_score": 23,
+      "away_score": 30
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "USC Trojans",
+      "away_team": "UCLA Bruins",
+      "home_score": 45,
+      "away_score": 10
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Arizona State Sun Devils",
+      "home_score": 42,
+      "away_score": 21
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Houston Cougars",
+      "away_team": "Baylor Bears",
+      "home_score": 30,
+      "away_score": 27
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "BYU Cougars",
+      "away_team": "Cincinnati Bearcats",
+      "home_score": 42,
+      "away_score": 10
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Oklahoma State Cowboys",
+      "away_team": "Kansas Jayhawks",
+      "home_score": 49,
+      "away_score": 47
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Southern Miss Golden Eagles",
+      "home_score": 10,
+      "away_score": 27
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "James Madison Dukes",
+      "away_team": "Coastal Carolina Chanticleers",
+      "home_score": 66,
+      "away_score": 10
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Georgia State Panthers",
+      "away_team": "Louisiana Ragin' Cajuns",
+      "home_score": 38,
+      "away_score": 40
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Arkansas State Red Wolves",
+      "away_team": "Troy Trojans",
+      "home_score": 21,
+      "away_score": 7
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Wyoming Cowboys",
+      "away_team": "UConn Huskies",
+      "home_score": 10,
+      "away_score": 17
+    }
   ]
 }
