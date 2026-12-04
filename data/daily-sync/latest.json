@@ -160,7 +160,7 @@
       "league": "NFL",
       "team": "Kansas City Chiefs",
       "stats": {
-        "wins": 8,
+        "wins": 9,
         "ties": 0,
         "won_round1_or_bye": false,
         "won_round2": false,
@@ -454,7 +454,7 @@
       "team": "Chicago Bulls",
       "stats": {
         "wins": 8,
-        "losses": 12,
+        "losses": 13,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -466,7 +466,7 @@
       "league": "NBA",
       "team": "Cleveland Cavaliers",
       "stats": {
-        "wins": 9,
+        "wins": 10,
         "losses": 12,
         "made_playoffs": false,
         "won_round1": false,
@@ -544,7 +544,7 @@
       "league": "NBA",
       "team": "Miami Heat",
       "stats": {
-        "wins": 13,
+        "wins": 14,
         "losses": 7,
         "made_playoffs": false,
         "won_round1": false,
@@ -571,7 +571,7 @@
       "team": "Washington Wizards",
       "stats": {
         "wins": 7,
-        "losses": 14,
+        "losses": 15,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -584,7 +584,7 @@
       "team": "Denver Nuggets",
       "stats": {
         "wins": 11,
-        "losses": 6,
+        "losses": 9,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -609,8 +609,8 @@
       "league": "NBA",
       "team": "Oklahoma City Thunder",
       "stats": {
-        "wins": 10,
-        "losses": 10,
+        "wins": 11,
+        "losses": 11,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -622,8 +622,8 @@
       "league": "NBA",
       "team": "Portland Trail Blazers",
       "stats": {
-        "wins": 13,
-        "losses": 6,
+        "wins": 14,
+        "losses": 7,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -714,7 +714,7 @@
       "team": "Dallas Mavericks",
       "stats": {
         "wins": 12,
-        "losses": 8,
+        "losses": 9,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -740,7 +740,7 @@
       "team": "Memphis Grizzlies",
       "stats": {
         "wins": 15,
-        "losses": 7,
+        "losses": 8,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -753,7 +753,7 @@
       "team": "New Orleans Pelicans",
       "stats": {
         "wins": 7,
-        "losses": 15,
+        "losses": 16,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -765,7 +765,7 @@
       "league": "NBA",
       "team": "San Antonio Spurs",
       "stats": {
-        "wins": 17,
+        "wins": 18,
         "losses": 5,
         "made_playoffs": false,
         "won_round1": false,
@@ -1283,7 +1283,7 @@
       "team": "Crystal Palace",
       "stats": {
         "standings_points": 7,
-        "goal_differential": -16
+        "goal_differential": -17
       }
     },
     {
@@ -1298,7 +1298,7 @@
       "league": "EPL",
       "team": "Fulham",
       "stats": {
-        "standings_points": 11,
+        "standings_points": 12,
         "goal_differential": -3
       }
     },
@@ -1330,16 +1330,16 @@
       "league": "EPL",
       "team": "Liverpool",
       "stats": {
-        "standings_points": 22,
-        "goal_differential": 8
+        "standings_points": 25,
+        "goal_differential": 9
       }
     },
     {
       "league": "EPL",
       "team": "Manchester City",
       "stats": {
-        "standings_points": 23,
-        "goal_differential": 8
+        "standings_points": 26,
+        "goal_differential": 10
       }
     },
     {
@@ -1347,7 +1347,7 @@
       "team": "Manchester United",
       "stats": {
         "standings_points": 8,
-        "goal_differential": -13
+        "goal_differential": -14
       }
     },
     {
@@ -1371,14 +1371,14 @@
       "team": "Sunderland",
       "stats": {
         "standings_points": 9,
-        "goal_differential": -11
+        "goal_differential": -12
       }
     },
     {
       "league": "EPL",
       "team": "Tottenham Hotspur",
       "stats": {
-        "standings_points": 18,
+        "standings_points": 19,
         "goal_differential": 3
       }
     },
@@ -1496,7 +1496,7 @@
     },
     {
       "league": "UCL",
-      "team": "Atl\u00e9tico Madrid",
+      "team": "Atlético Madrid",
       "stats": {
         "points": 7,
         "goal_differential": 1,
@@ -1664,7 +1664,7 @@
     },
     {
       "league": "UCL",
-      "team": "Bod\u00f8/Glimt",
+      "team": "Bodø/Glimt",
       "stats": {
         "points": 7,
         "goal_differential": -4,
@@ -1748,7 +1748,7 @@
     },
     {
       "league": "UCL",
-      "team": "Fenerbah\u00e7e",
+      "team": "Fenerbahçe",
       "stats": {
         "points": 8,
         "goal_differential": -4,
