@@ -1,73 +1,110 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "games": [
     {
       "league": "NBA",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Philadelphia 76ers",
-      "venue": "State Farm Arena",
-      "time_label": "7:00 PM ET — NBA Cup Quarterfinal"
+      "home_team": "Detroit Pistons",
+      "away_team": "Boston Celtics",
+      "venue": "Little Caesars Arena",
+      "time_label": "7:30 PM ET \u2014 NBA Cup Quarterfinal"
     },
     {
       "league": "NBA",
-      "home_team": "Dallas Mavericks",
-      "away_team": "San Antonio Spurs",
-      "venue": "American Airlines Center",
-      "time_label": "9:30 PM ET — NBA Cup Quarterfinal"
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Memphis Grizzlies",
+      "venue": "Moda Center",
+      "time_label": "10:00 PM ET \u2014 NBA Cup Quarterfinal"
     },
     {
-      "league": "NHL",
-      "home_team": "New York Islanders",
-      "away_team": "San Jose Sharks"
+      "league": "EPL",
+      "home_team": "Chelsea",
+      "away_team": "Liverpool",
+      "venue": "Stamford Bridge",
+      "time_label": "7:30 AM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Bournemouth",
+      "away_team": "Hull City",
+      "venue": "Vitality Stadium",
+      "time_label": "10:00 AM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Leeds United",
+      "away_team": "Ipswich Town",
+      "venue": "Elland Road",
+      "time_label": "10:00 AM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Manchester United",
+      "away_team": "Coventry City",
+      "venue": "Old Trafford",
+      "time_label": "10:00 AM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Aston Villa",
+      "away_team": "Crystal Palace",
+      "venue": "Villa Park",
+      "time_label": "10:00 AM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Nottingham Forest",
+      "away_team": "Brighton & Hove Albion",
+      "venue": "City Ground",
+      "time_label": "12:30 PM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Brentford",
+      "away_team": "Manchester City",
+      "venue": "Gtech Community Stadium",
+      "time_label": "3:00 PM ET"
     },
     {
       "league": "URC",
-      "home_team": "Ospreys",
-      "away_team": "Leinster",
-      "venue": "St Helen's, Swansea",
-      "time_label": "19:45 UK/Ireland"
+      "home_team": "Lions",
+      "away_team": "Bulls",
+      "venue": "Ellis Park, Johannesburg",
+      "time_label": "local SA time (sources disagreed on exact kickoff)"
     },
     {
       "league": "URC",
-      "home_team": "Edinburgh",
-      "away_team": "Dragons",
-      "venue": "Hive Stadium, Edinburgh",
-      "time_label": "19:45 UK/Ireland"
+      "home_team": "Sharks",
+      "away_team": "Stormers",
+      "venue": "Kings Park, Durban",
+      "time_label": "~17:00 local"
+    },
+    {
+      "league": "URC",
+      "home_team": "Cardiff",
+      "away_team": "Ulster",
+      "venue": "Cardiff Arms Park",
+      "time_label": "15:00 UK"
     },
     {
       "league": "NCAAF",
-      "home_team": "Utah Utes",
-      "away_team": "Texas Tech Red Raiders",
-      "venue": "AT&T Stadium, Arlington, TX (neutral site — Big 12 Championship)",
-      "time_label": "8:00 PM ET"
+      "home_team": "Miami (FL) Hurricanes",
+      "away_team": "Wake Forest Demon Deacons",
+      "venue": "Bank of America Stadium, Charlotte",
+      "time_label": "12:00 PM ET (ABC) \u2014 ACC Championship"
     },
     {
       "league": "NCAAF",
-      "home_team": "Georgia Southern Eagles",
-      "away_team": "Louisiana Tech Bulldogs",
-      "venue": "Paulson Stadium, Statesboro, GA (Sun Belt Championship)",
-      "time_label": "7:00 PM ET"
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Texas Longhorns",
+      "venue": "Mercedes-Benz Stadium, Atlanta",
+      "time_label": "4:00 PM ET (ABC) \u2014 SEC Championship"
     },
     {
       "league": "NCAAF",
-      "home_team": "Liberty Flames",
-      "away_team": "Jacksonville State Gamecocks",
-      "venue": "Williams Stadium, Lynchburg, VA (Conference USA Championship)",
-      "time_label": "7:00 PM ET"
-    },
-    {
-      "league": "NCAAF",
-      "home_team": "New Mexico Lobos",
-      "away_team": "North Dakota State Bison",
-      "venue": "University Stadium, Albuquerque, NM (Mountain West Championship)",
-      "time_label": "9:00 PM ET"
-    },
-    {
-      "league": "NCAAF",
-      "home_team": "Boise State Broncos",
-      "away_team": "San Diego State Aztecs",
-      "venue": "Albertsons Stadium, Boise, ID (Pac-12 Championship)",
-      "time_label": "8:00 PM ET"
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCLA Bruins",
+      "venue": "Lucas Oil Stadium, Indianapolis",
+      "time_label": "8:00 PM ET (FOX) \u2014 Big Ten Championship"
     }
   ]
 }
