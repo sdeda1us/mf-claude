@@ -46,18 +46,27 @@ from app.season_labels import CURRENT_SEASON, ZERO_STATS
 
 router = APIRouter(prefix="/seasons", tags=["seasons"])
 
-# Every league in the fall auction session (see LEAGUE_SESSION). NCAAMB/
-# NCAAWB's pools are ~360/~362 teams each, but the daily sync only ever
-# needs to cover whichever teams are actually rostered (84 total between
-# the two as of this writing, not the full pool) -- same "only synced
-# teams someone's actually drafted" design every other league here
-# already relies on. They were excluded until their 2026-27 season
-# actually started (Nov 1, 2026); re-added once it had been underway a
-# couple weeks. Unlike EPL/URC (every team in those two IS drafted, so
-# their column is a full standings preview), most of these leagues still
-# have plenty of undrafted teams sitting in the auction pool -- the daily
-# sync only seeds whichever teams actually appear on a roster right now,
-# by design, so a league's column here only ever reflects the teams
+# Every league in the fall auction session (see LEAGUE_SESSION) whose
+# real-world season has actually started this game season -- ATP/WTA are
+# deliberately left out even though they're rostered fall-session leagues
+# (see season_labels.CURRENT_SEASON's ATP/WTA comment): the cycle that
+# counts for this fall 2026-27 game season is the 2027 majors, starting
+# with the Australian Open ~Jan 2027 -- nothing has been played yet, so
+# there's nothing real to show, and an always-zero column just clutters
+# the Fall Scoring Summary table. Add them back once the Australian Open
+# is actually underway, same "activate once real action starts" pattern
+# NCAAMB/NCAAWB went through (see their own history in this list's past
+# versions) -- don't leave this out permanently.
+#
+# NCAAMB/NCAAWB's pools are ~360/~362 teams each, but the daily sync only
+# ever needs to cover whichever teams are actually rostered (84 total
+# between the two as of this writing, not the full pool) -- same "only
+# synced teams someone's actually drafted" design every other league here
+# already relies on. Unlike EPL/URC (every team in those two IS drafted,
+# so their column is a full standings preview), most of these leagues
+# still have plenty of undrafted teams sitting in the auction pool -- the
+# daily sync only seeds whichever teams actually appear on a roster right
+# now, by design, so a league's column here only ever reflects the teams
 # someone's actually drafted, not the whole league.
 SCORING_SUMMARY_LEAGUES = [
     "NFL",
@@ -69,19 +78,13 @@ SCORING_SUMMARY_LEAGUES = [
     "NCAAF",
     "NCAAMB",
     "NCAAWB",
-    "ATP",
-    "WTA",
 ]
 
-# Same leagues as SCORING_SUMMARY_LEAGUES minus ATP/WTA -- those two are
-# country/individual-match aggregates with no single "team vs team" game
-# to show in a schedule widget. NCAAMB/NCAAWB are included here even
-# though there's no games-sync wired up for them yet (no ESPN scoreboard
-# endpoint in espn_client.py's LEAGUE_ENDPOINTS) -- todays_games/
-# yesterdays_results simply show nothing for them until one exists, same
-# as any league with zero ScheduledGame rows; yesterdays_scoring_by_player
-# doesn't depend on ScheduledGame at all, so their point changes surface
-# there regardless.
+# Same leagues as SCORING_SUMMARY_LEAGUES, minus ATP/WTA defensively (a
+# no-op while they're already absent from that list above, but keeps this
+# correct the moment they're added back) -- those two are country/
+# individual-match aggregates with no single "team vs team" game to show
+# in a schedule widget, unlike every other league here, which does.
 TODAYS_GAMES_LEAGUES = [lg for lg in SCORING_SUMMARY_LEAGUES if lg not in ("ATP", "WTA")]
 
 
