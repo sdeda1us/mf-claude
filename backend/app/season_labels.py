@@ -21,8 +21,17 @@ from app.models import Team, TeamSeasonResult
 CURRENT_SEASON: dict[str, str] = {
     "NFL": "2026",
     "NCAAF": "2026",
-    "ATP": "2026",
-    "WTA": "2026",
+    # ATP/WTA run as majors spread across the calendar, not a single
+    # season -- per docs/wiki/README.md's "Game Seasons" rule, the
+    # cycle that counts for this fall 2026-27 game season is the one
+    # whose first major (the Australian Open) STARTS inside the
+    # window, i.e. the 2027 cycle (Jan 2027 Australian Open -> Sept
+    # 2027 US Open), not 2026 -- the 2026 cycle (Jan-Sept 2026) had
+    # already fully completed before this game season's window opened
+    # (Aug 21, 2026), so it belongs to the *prior* game season instead.
+    # Update to "2028" once the 2027 cycle itself is superseded.
+    "ATP": "2027",
+    "WTA": "2027",
     "NBA": "2026-27",
     "NHL": "2026-27",
     "EPL": "2026-27",
