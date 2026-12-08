@@ -1,45 +1,149 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "games": [
     {
-      "league": "NFL",
-      "home_team": "Seattle Seahawks",
-      "away_team": "Dallas Cowboys",
-      "venue": "Lumen Field",
-      "time_label": "8:15 PM ET"
+      "league": "NBA",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Boston Celtics",
+      "venue": "State Farm Arena",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Indiana Pacers",
-      "away_team": "Miami Heat",
-      "venue": "Gainbridge Fieldhouse",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "venue": "FedExForum",
+      "time_label": "9:30 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Montreal Canadiens",
+      "away_team": "Vegas Golden Knights",
+      "venue": "Bell Centre",
       "time_label": "7:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "New York Islanders",
+      "home_team": "Ottawa Senators",
+      "away_team": "Anaheim Ducks",
+      "venue": "Canadian Tire Centre",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Florida Panthers",
+      "away_team": "Boston Bruins",
+      "venue": "Amerant Bank Arena",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Carolina Hurricanes",
+      "away_team": "New York Rangers",
+      "venue": "Lenovo Center",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Winnipeg Jets",
+      "away_team": "Philadelphia Flyers",
+      "venue": "Canada Life Centre",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Pittsburgh Penguins",
+      "away_team": "Chicago Blackhawks",
+      "venue": "PPG Paints Arena",
+      "time_label": "7:30 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "St. Louis Blues",
       "away_team": "Colorado Avalanche",
-      "venue": "UBS Arena"
+      "venue": "Enterprise Center",
+      "time_label": "8:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "Tampa Bay Lightning",
-      "away_team": "Columbus Blue Jackets",
-      "venue": "Amalie Arena",
-      "time_label": "7:00 PM ET"
+      "home_team": "Calgary Flames",
+      "away_team": "Nashville Predators",
+      "venue": "Scotiabank Saddledome",
+      "time_label": "8:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "New York Rangers",
-      "away_team": "New Jersey Devils",
-      "venue": "Madison Square Garden",
-      "time_label": "7:00 PM ET"
+      "home_team": "Minnesota Wild",
+      "away_team": "Edmonton Oilers",
+      "venue": "Xcel Energy Center",
+      "time_label": "8:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "Vancouver Canucks",
-      "away_team": "Washington Capitals",
-      "venue": "Rogers Arena"
+      "home_team": "San Jose Sharks",
+      "away_team": "Seattle Kraken",
+      "venue": "SAP Center at San Jose",
+      "time_label": "10:00 PM ET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Viking",
+      "away_team": "Feyenoord",
+      "time_label": "6:45 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Villarreal",
+      "away_team": "Sabah FK",
+      "venue": "Estadio de la Cerámica",
+      "time_label": "6:45 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "AEK Athens",
+      "away_team": "Galatasaray",
+      "time_label": "9:00 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Roma",
+      "away_team": "Sporting CP",
+      "venue": "Stadio Olimpico",
+      "time_label": "9:00 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Aston Villa",
+      "away_team": "Paris Saint-Germain",
+      "venue": "Villa Park",
+      "time_label": "9:00 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Barcelona",
+      "away_team": "Manchester City",
+      "time_label": "9:00 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Bayern Munich",
+      "away_team": "Slavia Prague",
+      "venue": "Allianz Arena",
+      "time_label": "9:00 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Manchester United",
+      "away_team": "RB Leipzig",
+      "venue": "Old Trafford",
+      "time_label": "9:00 PM CET"
+    },
+    {
+      "league": "UCL",
+      "home_team": "Napoli",
+      "away_team": "Club Brugge",
+      "venue": "Stadio Diego Armando Maradona",
+      "time_label": "9:00 PM CET"
     }
   ]
 }
