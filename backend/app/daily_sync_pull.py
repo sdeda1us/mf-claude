@@ -54,7 +54,7 @@ from app.espn_epl_standings_sync import sync_epl_standings
 from app.espn_games_sync import sync_espn_games
 from app.espn_nba_standings_sync import sync_nba_standings
 from app.espn_ncaaf_standings_sync import sync_ncaaf_standings
-from app.espn_ncaamb_standings_sync import drop_regressions, sync_ncaamb_standings
+from app.espn_ncaamb_standings_sync import sync_ncaamb_standings
 from app.espn_ncaawb_standings_sync import sync_ncaawb_standings
 from app.espn_nfl_standings_sync import sync_nfl_standings
 from app.espn_results_sync import sync_espn_results
@@ -99,34 +99,11 @@ def pull_and_sync() -> dict:
 
     db = SessionLocal()
     try:
-        # NCAAMB/NCAAWB specifically: the routine's WebSearch-sourced
-        # numbers have been confirmed, in production, to occasionally
-        # regress a team's wins/losses below its own last-known value
-        # (see espn_ncaamb_standings_sync.py's drop_regressions
-        # docstring for the full incident) -- guard this path the same
-        # way the ESPN-direct standings sync already is, rather than
-        # trusting every league in this routine-fed batch equally. Left
-        # un-added for every other league here: no confirmed regression
-        # risk observed for them, and most already have their own
-        # ESPN-direct sync as the authoritative source anyway (this
-        # GitHub-fed batch is largely redundant for those).
-        cbb_entries = [e for e in entries if e.league in ("NCAAMB", "NCAAWB")]
-        other_entries = [e for e in entries if e.league not in ("NCAAMB", "NCAAWB")]
-        regressions: list[dict] = []
-        for league in ("NCAAMB", "NCAAWB"):
-            league_entries = [e for e in cbb_entries if e.league == league]
-            kept, dropped = drop_regressions(db, league, league_entries)
-            other_entries.extend(kept)
-            regressions.extend(dropped)
-
-        result = apply_daily_sync_batch(db, other_entries)
+        result = apply_daily_sync_batch(db, entries)
         db.commit()
     finally:
         db.close()
-    out = {"synced": result.synced, "skipped": [s.model_dump() for s in result.skipped]}
-    if regressions:
-        out["regressions_dropped"] = regressions
-    return out
+    return {"synced": result.synced, "skipped": [s.model_dump() for s in result.skipped]}
 
 
 async def _run_score_pull_and_report(context: str) -> None:

@@ -4,8 +4,8 @@ docstring for the full reasoning (identical shape/pitfalls on the
 women's endpoint: overall record is the first "wins"/"losses" block,
 followed by Home/Road/ranked-opponent splits that a naive
 {s["name"]: s["value"]} comprehension would silently prefer instead;
-same confirmed-in-production regression risk too, hence drop_regressions
-below -- see that module's docstring for what that guards against).
+same confirmed-in-production regression risk too, guarded centrally in
+daily_score_sync.sync_team_stats -- see that module's docstring).
 
 Only wins/losses are synced -- conference-tournament/NCAA-tournament
 bonus fields are left unset, same reasoning as the men's sync.
@@ -20,7 +20,7 @@ import logging
 from app.daily_score_sync import apply_daily_sync_batch
 from app.database import SessionLocal
 from app.espn_client import flatten_standings_entries, fetch_standings
-from app.espn_ncaamb_standings_sync import _first_stat, drop_regressions
+from app.espn_ncaamb_standings_sync import _first_stat
 from app.schemas import DailySyncEntryIn
 from app.team_name_aliases import canonicalize_team_name
 
@@ -49,15 +49,11 @@ def sync_ncaawb_standings() -> dict:
     entries = fetch_ncaawb_standings()
     db = SessionLocal()
     try:
-        entries, regressions = drop_regressions(db, LEAGUE, entries)
         result = apply_daily_sync_batch(db, entries)
         db.commit()
     finally:
         db.close()
-    out = {"synced": result.synced, "skipped": [s.model_dump() for s in result.skipped]}
-    if regressions:
-        out["regressions_dropped"] = regressions
-    return out
+    return {"synced": result.synced, "skipped": [s.model_dump() for s in result.skipped]}
 
 
 if __name__ == "__main__":

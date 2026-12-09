@@ -25,6 +25,7 @@ Run manually with:
     python -m app.daily_score_sync fixtures/day1.json
 where the fixture is a JSON list of {"league", "team", "stats"} objects.
 """
+import logging
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -32,6 +33,8 @@ from app.database import SessionLocal
 from app.league_rules import compute_score
 from app.models import RosterEntry, Season, SeasonStatus, Team, TeamDailyScore, TeamSeasonResult
 from app.schemas import DailySyncBatchResultOut, DailySyncEntryIn, DailySyncSkipOut
+
+logger = logging.getLogger("megafantasy.daily_score_sync")
 from app.season_labels import CURRENT_SEASON, SEASON_START_DATE
 
 EASTERN = ZoneInfo("America/New_York")  # matches backup.py / quiet_hours.py
@@ -55,6 +58,14 @@ class SeasonNotStartedError(Exception):
 
 
 class NoActiveSeasonError(Exception):
+    pass
+
+
+class RegressionError(Exception):
+    """Raised when incoming stats would decrease a team's own "wins" or
+    "losses" count below what's already stored -- see sync_team_stats'
+    regression check for why that's never legitimate."""
+
     pass
 
 
@@ -89,6 +100,28 @@ def sync_team_stats(
         .first()
     )
     if existing_season_result is not None:
+        # Regression guard: confirmed in production (Dec 2026, NCAAMB/
+        # NCAAWB) that an upstream source -- ESPN's standings feed
+        # directly, and separately the cloud routine's WebSearch
+        # research -- can serve a LOWER wins/losses count than a team's
+        # own last-known value, and not just as a one-off blip; it stuck
+        # across several consecutive days for several teams. A real
+        # season's wins/losses only ever go up, so any such entry is
+        # always wrong, never a legitimate result -- reject it outright
+        # rather than let it silently overwrite good data (which, before
+        # this guard existed, corrupted both TeamSeasonResult and
+        # TeamDailyScore until caught and manually reconciled). Checked
+        # here, not in a cumulative diff, so it also protects the direct
+        # POST /api/scoring-sync/batch path and any future caller, not
+        # just the two call sites that happened to add their own
+        # filtering first.
+        for key in ("wins", "losses"):
+            if key in stats and key in existing_season_result.stats:
+                if stats[key] < existing_season_result.stats[key]:
+                    raise RegressionError(
+                        f"{league} {team_name}: incoming {key}={stats[key]} would regress below "
+                        f"stored {key}={existing_season_result.stats[key]}"
+                    )
         existing_season_result.stats = stats
     else:
         db.add(
@@ -177,6 +210,9 @@ def apply_daily_sync_batch(db, entries: list[DailySyncEntryIn]) -> DailySyncBatc
             skipped.append(
                 DailySyncSkipOut(league=entry.league, team=entry.team, reason="season not started")
             )
+        except RegressionError as exc:
+            logger.warning("%s", exc)
+            skipped.append(DailySyncSkipOut(league=entry.league, team=entry.team, reason="regression"))
 
     return DailySyncBatchResultOut(synced=synced, skipped=skipped)
 
