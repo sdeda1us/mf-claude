@@ -16,10 +16,11 @@ file on its own schedule instead.
 
 Today's games / yesterday's results used to follow this same
 routine-commits-a-file/backend-pulls-it pattern (data/daily-games/,
-data/daily-results/), but those two now sync directly from ESPN's API
-instead -- see espn_games_sync.py / espn_results_sync.py and
-espn_client.py's module docstring. Same reasoning as nhl_standings_sync.py
-already bypassing the routine for NHL standings: an espn_test/ experiment
+data/daily-results/), but those two now sync directly from ESPN instead
+-- see espn_games_sync.py / espn_results_sync.py (and, for how, each of
+those modules' own docstring plus espn_core_games_client.py's). Same
+reasoning as nhl_standings_sync.py already bypassing the routine for NHL
+standings: an espn_test/ experiment
 found the routine's sandbox (and even the WebFetch tool) can't reach
 ESPN's API at all, while this backend -- unrestricted egress, same as the
 GitHub pull below -- can just fetch it directly, with far better
@@ -118,7 +119,7 @@ async def _run_score_pull_and_report(context: str) -> None:
 
 async def _run_espn_games_and_report(context: str) -> None:
     """Fetches today's schedule straight from ESPN -- see
-    espn_games_sync.py / espn_client.py's module docstrings. Separate from
+    espn_games_sync.py's module docstring. Separate from
     _run_score_pull_and_report so a failure here (including ESPN being
     unreachable or changing its response shape) never blocks or gets
     conflated with the score pull's own reporting -- that one stays the
@@ -132,9 +133,8 @@ async def _run_espn_games_and_report(context: str) -> None:
 
 async def _run_espn_results_and_report(context: str) -> None:
     """Fetches yesterday's final scores straight from ESPN -- see
-    espn_results_sync.py / espn_client.py's module docstrings. Separate
-    from the other pulls for the same isolation reason
-    _run_espn_games_and_report is."""
+    espn_results_sync.py's module docstring. Separate from the other
+    pulls for the same isolation reason _run_espn_games_and_report is."""
     try:
         result = await asyncio.to_thread(sync_espn_results)
         logger.info("ESPN results sync (%s): %s", context, result)

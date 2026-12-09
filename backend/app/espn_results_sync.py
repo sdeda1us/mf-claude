@@ -1,10 +1,16 @@
 """Syncs yesterday's final scores for the Home page's "Yesterday's
-Results" card directly from ESPN's scoreboard API, run from this backend
-process rather than the scheduled Claude Code routine's
-data/daily-results/ commit -- see espn_client.py's module docstring for
-why (same reasoning as nhl_standings_sync.py). Run alongside
+Results" card directly from ESPN, run from this backend process rather
+than the scheduled Claude Code routine's data/daily-results/ commit --
+same reasoning as nhl_standings_sync.py (the routine's sandbox rejects
+direct calls to most external hosts, ESPN's included). Run alongside
 daily_sync_pull.py's other pulls, from the same in-process schedule (see
 daily_sync_pull_loop).
+
+Sourced from sports.core.api.espn.com (via espn_core_games_client.py)
+rather than site.api.espn.com as of Dec 2026 -- see
+espn_core_client.py's docstring for why (Akamai 403-blocks this app's
+Railway egress IP on the old host) and espn_core_games_client.py's for
+how the games/results side differs from the standings side's migration.
 
 Can also be run on demand: `python -m app.espn_results_sync`
 """
@@ -14,9 +20,8 @@ from datetime import timedelta
 from app.daily_results_sync import sync_results_for_date
 from app.daily_score_sync import today_eastern
 from app.database import SessionLocal
-from app.espn_client import LEAGUE_ENDPOINTS, extract_games, fetch_scoreboard
+from app.espn_core_games_client import GAMES_LEAGUES, fetch_core_games
 from app.schemas import DailyResultEntryIn
-from app.team_name_aliases import canonicalize_team_name
 
 logger = logging.getLogger("megafantasy.espn_results_sync")
 
@@ -24,20 +29,20 @@ logger = logging.getLogger("megafantasy.espn_results_sync")
 def fetch_espn_results(result_date=None) -> list[DailyResultEntryIn]:
     result_date = result_date or (today_eastern() - timedelta(days=1))
     entries = []
-    for league in LEAGUE_ENDPOINTS:
+    for league in GAMES_LEAGUES:
         try:
-            raw = fetch_scoreboard(league, result_date)
+            games = fetch_core_games(league, result_date, include_scores=True)
         except Exception:
             logger.exception("ESPN results fetch failed for %s", league)
             continue
-        for g in extract_games(raw):
+        for g in games:
             if g["home_score"] is None:
                 continue  # not completed -- nothing to report
             entries.append(
                 DailyResultEntryIn(
                     league=league,
-                    home_team=canonicalize_team_name(league, g["home_team"]),
-                    away_team=canonicalize_team_name(league, g["away_team"]),
+                    home_team=g["home_team"],
+                    away_team=g["away_team"],
                     home_score=g["home_score"],
                     away_score=g["away_score"],
                 )

@@ -1,13 +1,14 @@
 """Client for ESPN's lower-level "core" API (sports.core.api.espn.com),
-used by the espn_*_standings_sync modules instead of the "site" API
-(site.api.espn.com, see espn_client.py's docstring) that every one of
-them used until Dec 2026 -- confirmed via a direct test from this app's
-Railway container that Akamai (ESPN's WAF) is now returning a 403
-"Access Denied" for every site.api.espn.com request from this app's
-specific egress IP (scoreboard AND standings paths alike), while the
-exact same request succeeds from a non-Railway IP, and sports.core.api.espn.com
-returns 200 from the SAME blocked Railway IP. Not a code/header issue --
-an IP-level block on that one host.
+used by the espn_*_standings_sync modules (and, via
+espn_core_games_client.py, the games/results sync too) instead of the
+"site" API (site.api.espn.com) every one of them used until Dec 2026 --
+confirmed via a direct test from this app's Railway container that
+Akamai (ESPN's WAF) is now returning a 403 "Access Denied" for every
+site.api.espn.com request from this app's specific egress IP (scoreboard
+AND standings paths alike), while the exact same request succeeds from a
+non-Railway IP, and sports.core.api.espn.com returns 200 from the SAME
+blocked Railway IP. Not a code/header issue -- an IP-level block on that
+one host.
 
 The core API's shape is much less convenient than the "site" API's
 bundled-per-league calls:

@@ -2,9 +2,10 @@
 per league synced via espn_core_client.py (sports.core.api.espn.com).
 
 Why static instead of resolved live: the core API only gives each standings
-entry a team "$ref" link (e.g. ".../teams/26?..."), not an inline display
-name -- resolving it live would mean one extra request per team per sync (ok
-for NFL's 32, expensive for NCAAMB/NCAAWB's ~364 each, and that extra request
+entry (or, for espn_core_games_client.py, each event's competitor) a team
+"$ref" link (e.g. ".../teams/26?..."), not an inline display name --
+resolving it live would mean one extra request per team per sync (ok for
+NFL's 32, expensive for NCAAMB/NCAAWB's ~364 each, and that extra request
 volume risks tripping the exact kind of IP-based blocking this migration
 exists to avoid). Instead, every id that actually appears in each league's
 real standings/0 response was resolved ONCE via a direct per-team core-API
@@ -16,6 +17,12 @@ if this ever needs rebuilding (do NOT resolve names from site.api.espn.com's
 is silently ignored for /teams the way it IS honored for /scoreboard and
 /standings, so a capped-at-500 NCAAF fetch came back missing 16 real FBS
 teams that just happened to sort past the cutoff).
+
+NHL has no entry in espn_core_client.STANDINGS_GROUPS (its standings come
+from the NHL's own API, not ESPN -- see nhl_standings_sync.py) but is
+still resolved here, the same way, for espn_core_games_client.py's
+games/results sync, which does go through ESPN for every league
+including NHL.
 
 ESPN team ids are effectively permanent (a franchise relocation/rename keeps
 the same numeric id -- e.g. the Athletics' Oakland->Sacramento->Vegas move
@@ -59,6 +66,40 @@ ESPN_TEAM_IDS: dict[str, dict[int, str]] = {
         30: 'Jacksonville Jaguars',
         33: 'Baltimore Ravens',
         34: 'Houston Texans',
+    },
+    "NHL": {
+        1: 'Boston Bruins',
+        2: 'Buffalo Sabres',
+        3: 'Calgary Flames',
+        4: 'Chicago Blackhawks',
+        5: 'Detroit Red Wings',
+        6: 'Edmonton Oilers',
+        7: 'Carolina Hurricanes',
+        8: 'Los Angeles Kings',
+        9: 'Dallas Stars',
+        10: 'Montreal Canadiens',
+        11: 'New Jersey Devils',
+        12: 'New York Islanders',
+        13: 'New York Rangers',
+        14: 'Ottawa Senators',
+        15: 'Philadelphia Flyers',
+        16: 'Pittsburgh Penguins',
+        17: 'Colorado Avalanche',
+        18: 'San Jose Sharks',
+        19: 'St. Louis Blues',
+        20: 'Tampa Bay Lightning',
+        21: 'Toronto Maple Leafs',
+        22: 'Vancouver Canucks',
+        23: 'Washington Capitals',
+        25: 'Anaheim Ducks',
+        26: 'Florida Panthers',
+        27: 'Nashville Predators',
+        28: 'Winnipeg Jets',
+        29: 'Columbus Blue Jackets',
+        30: 'Minnesota Wild',
+        37: 'Vegas Golden Knights',
+        124292: 'Seattle Kraken',
+        129764: 'Utah Mammoth',
     },
     "NBA": {
         1: 'Atlanta Hawks',
