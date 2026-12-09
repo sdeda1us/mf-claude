@@ -3,14 +3,16 @@ same pattern as the other espn_*_standings_sync modules, see
 espn_nba_standings_sync.py's docstring for why this bypasses the
 routine.
 
-ESPN's overall-record stats for this endpoint are oddly incomplete: each
-team's "stats" list has a "wins" entry but no matching overall "losses"
-entry (only a conference-scoped "divisionLosses", not what
-league_rules.compute_score needs) -- confirmed by inspecting a sample
-team's raw stat list, not a guess. The one stat that DOES carry the true
-overall record is "total", whose value is always null but whose
-"summary" field is a plain "W-L" string (e.g. "7-1") -- so losses is
-parsed from there instead of read directly like every other league here.
+Sourced from sports.core.api.espn.com (via espn_core_client.py) rather
+than site.api.espn.com as of Dec 2026 -- see that module's docstring for
+why (Akamai 403-blocks this app's Railway egress IP on the old host).
+That migration incidentally fixed an old-API-only data gap: the site API's
+overall-record stats for this endpoint used to have a "wins" entry with
+no matching overall "losses" entry (only a conference-scoped
+"divisionLosses"), forcing losses to be parsed out of a "total" stat's
+"W-L"-shaped summary string instead -- confirmed via direct inspection
+that the core API's "overall" record has a clean, correct "losses" stat
+like every other league here, so that workaround is gone.
 
 Only wins/reg_season_losses are synced -- playoff_bid/playoff_wins/
 playoff_bye are left unset, same intentional limitation the other
@@ -26,22 +28,26 @@ import logging
 
 from app.daily_score_sync import apply_daily_sync_batch
 from app.database import SessionLocal
-from app.espn_client import fetch_standings, flatten_standings_entries
+from app.espn_core_client import fetch_core_standings
+from app.espn_team_ids import ESPN_TEAM_IDS
 from app.schemas import DailySyncEntryIn
-from app.team_name_aliases import canonicalize_team_name
 
 logger = logging.getLogger("megafantasy.espn_ncaaf_standings_sync")
 
+LEAGUE = "NCAAF"
+
 
 def fetch_ncaaf_standings() -> list[DailySyncEntryIn]:
-    raw = fetch_standings("NCAAF")
+    team_ids = ESPN_TEAM_IDS[LEAGUE]
     entries = []
-    for entry in flatten_standings_entries(raw):
-        name = canonicalize_team_name("NCAAF", entry["team"]["displayName"])
-        total = next(s for s in entry["stats"] if s.get("type") == "total")
-        wins, losses = (int(n) for n in total["summary"].split("-")[:2])
-        stats = {"wins": wins, "reg_season_losses": losses}
-        entries.append(DailySyncEntryIn(league="NCAAF", team=name, stats=stats))
+    for entry in fetch_core_standings(LEAGUE):
+        name = team_ids.get(entry["espn_id"])
+        wins = entry["stats"].get("wins")
+        losses = entry["stats"].get("losses")
+        if name is None or wins is None or losses is None:
+            continue
+        stats = {"wins": int(wins), "reg_season_losses": int(losses)}
+        entries.append(DailySyncEntryIn(league=LEAGUE, team=name, stats=stats))
     return entries
 
 

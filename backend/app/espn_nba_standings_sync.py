@@ -7,9 +7,14 @@ at all (not even a partial miss like EPL's Tottenham gap), leaving every
 rostered NBA owner's point change stuck on "pending" despite the games
 themselves already displaying correctly via espn_results_sync.py.
 
-Unlike EPL's single table, ESPN splits NBA standings into two conference
-children -- both get flattened into one 30-team batch; the fantasy score
-formula (league_rules.compute_score) doesn't care about conference.
+Sourced from sports.core.api.espn.com (via espn_core_client.py) rather
+than site.api.espn.com's own standings endpoint as of Dec 2026 -- see
+espn_core_client.py's docstring for why (Akamai 403-blocks this app's
+Railway egress IP on the old host). Unlike EPL's single table, ESPN
+splits NBA standings into two conferences -- espn_core_client's
+STANDINGS_GROUPS fetches and concatenates both (group ids 5/6) into one
+30-team batch; the fantasy score formula (league_rules.compute_score)
+doesn't care about conference.
 
 Run alongside daily_sync_pull.py's other pulls, from the same in-process
 schedule (see daily_sync_pull_loop).
@@ -18,33 +23,28 @@ Can also be run on demand: `python -m app.espn_nba_standings_sync`
 """
 import logging
 
-import requests
-
 from app.daily_score_sync import apply_daily_sync_batch
 from app.database import SessionLocal
+from app.espn_core_client import fetch_core_standings
+from app.espn_team_ids import ESPN_TEAM_IDS
 from app.schemas import DailySyncEntryIn
-from app.team_name_aliases import canonicalize_team_name
 
 logger = logging.getLogger("megafantasy.espn_nba_standings_sync")
 
-STANDINGS_URL = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+LEAGUE = "NBA"
 
 
 def fetch_nba_standings() -> list[DailySyncEntryIn]:
-    resp = requests.get(STANDINGS_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
-    resp.raise_for_status()
-    payload = resp.json()
-
+    team_ids = ESPN_TEAM_IDS[LEAGUE]
     entries = []
-    for conference in payload["children"]:
-        for entry in conference["standings"]["entries"]:
-            name = canonicalize_team_name("NBA", entry["team"]["displayName"])
-            stat_by_name = {s["name"]: s["value"] for s in entry["stats"] if "value" in s}
-            stats = {
-                "wins": int(stat_by_name["wins"]),
-                "losses": int(stat_by_name["losses"]),
-            }
-            entries.append(DailySyncEntryIn(league="NBA", team=name, stats=stats))
+    for entry in fetch_core_standings(LEAGUE):
+        name = team_ids.get(entry["espn_id"])
+        wins = entry["stats"].get("wins")
+        losses = entry["stats"].get("losses")
+        if name is None or wins is None or losses is None:
+            continue
+        stats = {"wins": int(wins), "losses": int(losses)}
+        entries.append(DailySyncEntryIn(league=LEAGUE, team=name, stats=stats))
     return entries
 
 

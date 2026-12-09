@@ -1,12 +1,26 @@
-"""Shared client for ESPN's public (unofficial, undocumented) scoreboard
-API -- used by espn_games_sync.py and espn_results_sync.py to fetch
-today's schedule / yesterday's results directly from this backend
-process, the same way nhl_standings_sync.py fetches NHL standings
-directly rather than depending on the scheduled Claude Code routine (see
-that module's docstring for why: the routine's sandbox rejects direct
-calls to most external hosts, ESPN's included -- confirmed by a one-off
-espn_test/ experiment where even the WebFetch tool got a 403 against
-this same API).
+"""Shared client for ESPN's public (unofficial, undocumented) "site" API
+-- used by espn_games_sync.py and espn_results_sync.py to fetch today's
+schedule / yesterday's results directly from this backend process, the
+same way nhl_standings_sync.py fetches NHL standings directly rather
+than depending on the scheduled Claude Code routine (see that module's
+docstring for why: the routine's sandbox rejects direct calls to most
+external hosts, ESPN's included -- confirmed by a one-off espn_test/
+experiment where even the WebFetch tool got a 403 against this same
+API).
+
+No longer used for standings as of Dec 2026 -- every espn_*_standings_sync
+module now sources from sports.core.api.espn.com via espn_core_client.py
+instead, after Akamai (ESPN's WAF) started 403-blocking this app's
+Railway egress IP on this module's host (site.api.espn.com) specifically.
+Still used for the scoreboard/games+results path below, which hits the
+SAME blocked host and is therefore ALSO currently broken in production
+(confirmed 403 in Railway logs) -- not yet migrated to the core API,
+since that side is architecturally harder (no single "scoreboard for
+date X" equivalent; would need one request per event plus more to resolve
+each competitor's final score) and carries a real risk of silently
+under-covering a day's games if rushed. Flagged, not fixed, as of this
+docstring; see this module's git history/commit messages around Dec 2026
+for the standings-side migration this module still needs to follow.
 
 No API key or auth; no published SLA or rate-limit docs. Scoped to the
 leagues in TODAYS_GAMES_LEAGUES (backend/app/routers/seasons.py) -- see
@@ -18,24 +32,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports"
-STANDINGS_BASE = "https://site.api.espn.com/apis/v2/sports"
 EASTERN = ZoneInfo("America/New_York")
-
-# Standings-capable leagues -> (sport path, extra query params), used by
-# the espn_*_standings_sync modules (NFL/NCAAF/UCL/URC -- NBA and EPL
-# hardcode their own URL in their own sync module since they predate this
-# shared helper; NHL comes from the NHL's own API, not ESPN, see
-# nhl_standings_sync.py). Same sport paths as LEAGUE_ENDPOINTS above, just
-# a different ESPN API surface (v2/.../standings instead of
-# site/v2/.../scoreboard).
-STANDINGS_ENDPOINTS = {
-    "NFL": ("football/nfl", {}),
-    "UCL": ("soccer/uefa.champions", {}),
-    "URC": ("rugby/270557", {}),
-    "NCAAF": ("football/college-football", {}),
-    "NCAAMB": ("basketball/mens-college-basketball", {"group": "50"}),
-    "NCAAWB": ("basketball/womens-college-basketball", {"group": "50"}),
-}
 
 # Megafantasy league code -> (ESPN scoreboard URL path, extra query params).
 # NCAAF: groups=80 scopes to FBS (matches CLAUDE.md's 138-team FBS-only
@@ -82,34 +79,6 @@ def fetch_scoreboard(league: str, game_date: date | None = None, timeout: int = 
     )
     resp.raise_for_status()
     return resp.json()
-
-
-def fetch_standings(league: str, timeout: int = 30) -> dict:
-    """Raw standings JSON for one league (current season, current state --
-    no historical-date parameter the way scoreboard has)."""
-    path, extra = STANDINGS_ENDPOINTS[league]
-    resp = requests.get(
-        f"{STANDINGS_BASE}/{path}/standings",
-        params=extra,
-        headers={"User-Agent": "Mozilla/5.0"},
-        timeout=timeout,
-    )
-    resp.raise_for_status()
-    return resp.json()
-
-
-def flatten_standings_entries(node: dict) -> list[dict]:
-    """ESPN nests standings by conference/division to an inconsistent
-    depth -- most conferences carry entries directly, but at least one
-    (NCAAF's Sun Belt) nests an extra "children" level for divisions
-    instead. Recursing through every "children" list and collecting each
-    node's "standings.entries" handles both shapes (and however deep a
-    future league nests) without needing to special-case which leagues
-    have divisions."""
-    entries = list(node.get("standings", {}).get("entries", []))
-    for child in node.get("children", []):
-        entries.extend(flatten_standings_entries(child))
-    return entries
 
 
 def _format_time_label(iso_date: str) -> str:

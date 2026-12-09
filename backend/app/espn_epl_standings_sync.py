@@ -10,8 +10,12 @@ pipeline, which showed up as a stuck "pending" point-change for
 Tottenham's owner on the Home page despite the match itself (Chelsea
 0-2 Tottenham) already displaying correctly via espn_results_sync.py.
 
-One ESPN call returns the full 20-team table, so there's no partial-
-coverage risk here the way there was with 7 separate scoreboard calls.
+Sourced from sports.core.api.espn.com (via espn_core_client.py) rather
+than site.api.espn.com's own standings endpoint as of Dec 2026 -- see
+espn_core_client.py's docstring for why (Akamai 403-blocks this app's
+Railway egress IP on the old host). One group (id 1) still returns the
+full 20-team table in one call, so there's no partial-coverage risk here
+the way there was with 7 separate scoreboard calls.
 
 Run alongside daily_sync_pull.py's other pulls, from the same in-process
 schedule (see daily_sync_pull_loop).
@@ -20,34 +24,28 @@ Can also be run on demand: `python -m app.espn_epl_standings_sync`
 """
 import logging
 
-import requests
-
 from app.daily_score_sync import apply_daily_sync_batch
 from app.database import SessionLocal
+from app.espn_core_client import fetch_core_standings
+from app.espn_team_ids import ESPN_TEAM_IDS
 from app.schemas import DailySyncEntryIn
-from app.team_name_aliases import canonicalize_team_name
 
 logger = logging.getLogger("megafantasy.espn_epl_standings_sync")
 
-STANDINGS_URL = "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+LEAGUE = "EPL"
 
 
 def fetch_epl_standings() -> list[DailySyncEntryIn]:
-    resp = requests.get(STANDINGS_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
-    resp.raise_for_status()
-    payload = resp.json()
-
+    team_ids = ESPN_TEAM_IDS[LEAGUE]
     entries = []
-    for entry in payload["children"][0]["standings"]["entries"]:
-        name = canonicalize_team_name("EPL", entry["team"]["displayName"])
-        # "overall" (e.g. "7-0-1") has no "value" key, unlike every
-        # numeric stat -- skip entries without one rather than crash.
-        stat_by_name = {s["name"]: s["value"] for s in entry["stats"] if "value" in s}
-        stats = {
-            "standings_points": int(stat_by_name["points"]),
-            "goal_differential": int(stat_by_name["pointDifferential"]),
-        }
-        entries.append(DailySyncEntryIn(league="EPL", team=name, stats=stats))
+    for entry in fetch_core_standings(LEAGUE):
+        name = team_ids.get(entry["espn_id"])
+        points = entry["stats"].get("points")
+        differential = entry["stats"].get("pointDifferential")
+        if name is None or points is None or differential is None:
+            continue
+        stats = {"standings_points": int(points), "goal_differential": int(differential)}
+        entries.append(DailySyncEntryIn(league=LEAGUE, team=name, stats=stats))
     return entries
 
 

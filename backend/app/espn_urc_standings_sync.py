@@ -3,13 +3,17 @@ standings API -- same pattern as the other espn_*_standings_sync
 modules, see espn_nba_standings_sync.py's docstring for why this
 bypasses the routine.
 
+Sourced from sports.core.api.espn.com (via espn_core_client.py) rather
+than site.api.espn.com as of Dec 2026 -- see that module's docstring for
+why (Akamai 403-blocks this app's Railway egress IP on the old host).
+
 Note the stat name trap: ESPN's rugby standings expose both
 "differential" (a per-game average, e.g. 11.8) and "pointsDifference"
 (the season-total aggregate league_rules.compute_score actually wants,
 e.g. 47) -- confirmed by checking gamesPlayed * differential ≈
 pointsDifference for a sample team. Easy to grab the wrong one since
 "differential" sorts first alphabetically and reads as the obvious
-match for "points_difference".
+match for "points_difference". Still true on the core API host.
 
 Only table_points/points_difference are synced -- the playoff bonus
 fields (made_playoffs, won_quarterfinal, etc.) are left unset; the
@@ -25,24 +29,26 @@ import logging
 
 from app.daily_score_sync import apply_daily_sync_batch
 from app.database import SessionLocal
-from app.espn_client import fetch_standings, flatten_standings_entries
+from app.espn_core_client import fetch_core_standings
+from app.espn_team_ids import ESPN_TEAM_IDS
 from app.schemas import DailySyncEntryIn
-from app.team_name_aliases import canonicalize_team_name
 
 logger = logging.getLogger("megafantasy.espn_urc_standings_sync")
 
+LEAGUE = "URC"
+
 
 def fetch_urc_standings() -> list[DailySyncEntryIn]:
-    raw = fetch_standings("URC")
+    team_ids = ESPN_TEAM_IDS[LEAGUE]
     entries = []
-    for entry in flatten_standings_entries(raw):
-        name = canonicalize_team_name("URC", entry["team"]["displayName"])
-        stat_by_name = {s["name"]: s["value"] for s in entry["stats"] if "value" in s}
-        stats = {
-            "table_points": int(stat_by_name["points"]),
-            "points_difference": int(stat_by_name["pointsDifference"]),
-        }
-        entries.append(DailySyncEntryIn(league="URC", team=name, stats=stats))
+    for entry in fetch_core_standings(LEAGUE):
+        name = team_ids.get(entry["espn_id"])
+        points = entry["stats"].get("points")
+        difference = entry["stats"].get("pointsDifference")
+        if name is None or points is None or difference is None:
+            continue
+        stats = {"table_points": int(points), "points_difference": int(difference)}
+        entries.append(DailySyncEntryIn(league=LEAGUE, team=name, stats=stats))
     return entries
 
 
