@@ -1,151 +1,88 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "results": [
     {
-      "league": "NBA",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Boston Celtics",
-      "home_score": 97,
-      "away_score": 111
-    },
-    {
-      "league": "NBA",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "San Antonio Spurs",
-      "home_score": 91,
-      "away_score": 109
-    },
-    {
       "league": "NHL",
-      "home_team": "Montreal Canadiens",
-      "away_team": "Vegas Golden Knights",
-      "home_score": 3,
-      "away_score": 5
-    },
-    {
-      "league": "NHL",
-      "home_team": "Ottawa Senators",
-      "away_team": "Anaheim Ducks",
-      "home_score": 6,
+      "home_team": "New Jersey Devils",
+      "away_team": "Detroit Red Wings",
+      "home_score": 7,
       "away_score": 1
     },
     {
       "league": "NHL",
-      "home_team": "Florida Panthers",
-      "away_team": "Boston Bruins",
-      "home_score": 7,
-      "away_score": 3
-    },
-    {
-      "league": "NHL",
-      "home_team": "Carolina Hurricanes",
-      "away_team": "New York Rangers",
-      "home_score": 6,
+      "home_team": "Dallas Stars",
+      "away_team": "Toronto Maple Leafs",
+      "home_score": 3,
       "away_score": 0
     },
     {
       "league": "NHL",
-      "home_team": "Winnipeg Jets",
-      "away_team": "Philadelphia Flyers",
-      "home_score": 4,
-      "away_score": 3
-    },
-    {
-      "league": "NHL",
-      "home_team": "Pittsburgh Penguins",
-      "away_team": "Chicago Blackhawks",
-      "home_score": 5,
-      "away_score": 3
-    },
-    {
-      "league": "NHL",
-      "home_team": "St. Louis Blues",
-      "away_team": "Colorado Avalanche",
-      "home_score": 5,
-      "away_score": 2
-    },
-    {
-      "league": "NHL",
-      "home_team": "Calgary Flames",
-      "away_team": "Nashville Predators",
+      "home_team": "Los Angeles Kings",
+      "away_team": "San Jose Sharks",
       "home_score": 6,
-      "away_score": 5
-    },
-    {
-      "league": "NHL",
-      "home_team": "Minnesota Wild",
-      "away_team": "Edmonton Oilers",
-      "home_score": 1,
-      "away_score": 5
-    },
-    {
-      "league": "NHL",
-      "home_team": "San Jose Sharks",
-      "away_team": "Seattle Kraken",
-      "home_score": 5,
-      "away_score": 4
-    },
-    {
-      "league": "UCL",
-      "home_team": "Viking",
-      "away_team": "Feyenoord",
-      "home_score": 3,
-      "away_score": 2
-    },
-    {
-      "league": "UCL",
-      "home_team": "Villarreal",
-      "away_team": "Sabah FK",
-      "home_score": 4,
-      "away_score": 2
-    },
-    {
-      "league": "UCL",
-      "home_team": "AEK Athens",
-      "away_team": "Galatasaray",
-      "home_score": 3,
       "away_score": 3
     },
     {
       "league": "UCL",
-      "home_team": "Roma",
-      "away_team": "Sporting CP",
+      "home_team": "Real Betis",
+      "away_team": "Como",
       "home_score": 0,
       "away_score": 0
     },
     {
       "league": "UCL",
-      "home_team": "Aston Villa",
-      "away_team": "Paris Saint-Germain",
-      "home_score": 1,
-      "away_score": 1
+      "home_team": "Slovan Bratislava",
+      "away_team": "Shakhtar Donetsk",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "league": "UCL",
-      "home_team": "Barcelona",
-      "away_team": "Manchester City",
+      "home_team": "Arsenal",
+      "away_team": "Real Madrid",
+      "home_score": 2,
+      "away_score": 4
+    },
+    {
+      "league": "UCL",
+      "home_team": "Borussia Dortmund",
+      "away_team": "Inter Milan",
       "home_score": 2,
       "away_score": 1
     },
     {
       "league": "UCL",
-      "home_team": "Bayern Munich",
-      "away_team": "Slavia Prague",
-      "home_score": 3,
-      "away_score": 5
+      "home_team": "LASK",
+      "away_team": "Fenerbahçe",
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "league": "UCL",
-      "home_team": "Manchester United",
-      "away_team": "RB Leipzig",
+      "home_team": "Liverpool",
+      "away_team": "Porto",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "league": "UCL",
+      "home_team": "Lens",
+      "away_team": "Bodø/Glimt",
+      "home_score": 4,
+      "away_score": 0
+    },
+    {
+      "league": "UCL",
+      "home_team": "PSV",
+      "away_team": "Atlético Madrid",
       "home_score": 1,
       "away_score": 1
     },
     {
       "league": "UCL",
-      "home_team": "Napoli",
-      "away_team": "Club Brugge",
-      "home_score": 2,
+      "home_team": "VfB Stuttgart",
+      "away_team": "Lille",
+      "home_score": 0,
       "away_score": 1
     }
   ]

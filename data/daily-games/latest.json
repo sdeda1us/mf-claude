@@ -1,87 +1,158 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "games": [
     {
+      "league": "NFL",
+      "home_team": "New England Patriots",
+      "away_team": "Minnesota Vikings",
+      "venue": "Gillette Stadium",
+      "time_label": "8:15 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Detroit Pistons",
+      "venue": "Xfinity Mobile Arena",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Orlando Magic",
+      "away_team": "Chicago Bulls",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Washington Wizards",
+      "away_team": "Indiana Pacers",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Charlotte Hornets",
+      "away_team": "New York Knicks",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Brooklyn Nets",
+      "away_team": "New Orleans Pelicans",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Miami Heat",
+      "away_team": "Cleveland Cavaliers",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Toronto Raptors",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Portland Trail Blazers",
+      "venue": "American Airlines Center",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Utah Jazz",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Sacramento Kings",
+      "away_team": "Minnesota Timberwolves",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Phoenix Suns",
+      "away_team": "Oklahoma City Thunder",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Houston Rockets",
+      "time_label": "10:30 PM ET"
+    },
+    {
       "league": "NHL",
-      "home_team": "New Jersey Devils",
-      "away_team": "Detroit Red Wings",
-      "venue": "Prudential Center",
+      "home_team": "Montreal Canadiens",
+      "away_team": "Anaheim Ducks",
       "time_label": "7:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "Dallas Stars",
-      "away_team": "Toronto Maple Leafs",
-      "venue": "American Airlines Center",
-      "time_label": "7:30 PM ET"
+      "home_team": "Tampa Bay Lightning",
+      "away_team": "Boston Bruins",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "Los Angeles Kings",
-      "away_team": "San Jose Sharks",
-      "venue": "Crypto.com Arena",
+      "home_team": "Buffalo Sabres",
+      "away_team": "Edmonton Oilers",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "New York Islanders",
+      "away_team": "Calgary Flames",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Ottawa Senators",
+      "away_team": "Vegas Golden Knights",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Winnipeg Jets",
+      "away_team": "Chicago Blackhawks",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Columbus Blue Jackets",
+      "away_team": "Minnesota Wild",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Florida Panthers",
+      "away_team": "Pittsburgh Penguins",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Vancouver Canucks",
+      "away_team": "Nashville Predators",
+      "time_label": "10:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Utah Mammoth",
+      "away_team": "St. Louis Blues",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Seattle Kraken",
+      "away_team": "Washington Capitals",
       "time_label": "9:30 PM ET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "Real Betis",
-      "away_team": "Como",
-      "venue": "Estadio Benito Villamar\u00edn",
-      "time_label": "6:45 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "Slovan Bratislava",
-      "away_team": "Shakhtar Donetsk",
-      "time_label": "6:45 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "Arsenal",
-      "away_team": "Real Madrid",
-      "venue": "Emirates Stadium",
-      "time_label": "9:00 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "Borussia Dortmund",
-      "away_team": "Inter Milan",
-      "venue": "Signal Iduna Park",
-      "time_label": "9:00 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "LASK",
-      "away_team": "Fenerbah\u00e7e",
-      "time_label": "9:00 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "Liverpool",
-      "away_team": "Porto",
-      "venue": "Anfield",
-      "time_label": "9:00 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "Lens",
-      "away_team": "Bod\u00f8/Glimt",
-      "venue": "Stade Bollaert-Delelis",
-      "time_label": "9:00 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "PSV",
-      "away_team": "Atl\u00e9tico Madrid",
-      "venue": "Philips Stadion",
-      "time_label": "9:00 PM CET"
-    },
-    {
-      "league": "UCL",
-      "home_team": "VfB Stuttgart",
-      "away_team": "Lille",
-      "venue": "MHPArena",
-      "time_label": "9:00 PM CET"
     }
   ]
 }
