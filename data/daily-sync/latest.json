@@ -280,7 +280,7 @@
       "league": "NFL",
       "team": "Minnesota Vikings",
       "stats": {
-        "wins": 9,
+        "wins": 10,
         "ties": 0,
         "won_round1_or_bye": false,
         "won_round2": false,
@@ -328,7 +328,7 @@
       "league": "NFL",
       "team": "Tampa Bay Buccaneers",
       "stats": {
-        "wins": 3,
+        "wins": 4,
         "ties": 0,
         "won_round1_or_bye": false,
         "won_round2": false,
@@ -386,7 +386,33 @@
     },
     {
       "league": "NBA",
+      "team": "Philadelphia 76ers",
+      "stats": {
+        "wins": 18,
+        "losses": 7,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
       "team": "Boston Celtics",
+      "stats": {
+        "wins": 16,
+        "losses": 8,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Miami Heat",
       "stats": {
         "wins": 15,
         "losses": 8,
@@ -399,10 +425,23 @@
     },
     {
       "league": "NBA",
-      "team": "Brooklyn Nets",
+      "team": "Detroit Pistons",
       "stats": {
-        "wins": 6,
-        "losses": 15,
+        "wins": 15,
+        "losses": 8,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Atlanta Hawks",
+      "stats": {
+        "wins": 14,
+        "losses": 9,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -414,7 +453,7 @@
       "league": "NBA",
       "team": "New York Knicks",
       "stats": {
-        "wins": 12,
+        "wins": 13,
         "losses": 11,
         "made_playoffs": false,
         "won_round1": false,
@@ -425,10 +464,10 @@
     },
     {
       "league": "NBA",
-      "team": "Philadelphia 76ers",
+      "team": "Orlando Magic",
       "stats": {
-        "wins": 18,
-        "losses": 6,
+        "wins": 11,
+        "losses": 11,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -440,20 +479,7 @@
       "league": "NBA",
       "team": "Toronto Raptors",
       "stats": {
-        "wins": 8,
-        "losses": 13,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Chicago Bulls",
-      "stats": {
-        "wins": 8,
+        "wins": 10,
         "losses": 13,
         "made_playoffs": false,
         "won_round1": false,
@@ -467,7 +493,7 @@
       "team": "Cleveland Cavaliers",
       "stats": {
         "wins": 10,
-        "losses": 13,
+        "losses": 14,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -477,10 +503,23 @@
     },
     {
       "league": "NBA",
-      "team": "Detroit Pistons",
+      "team": "Chicago Bulls",
       "stats": {
-        "wins": 14,
-        "losses": 8,
+        "wins": 9,
+        "losses": 14,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Washington Wizards",
+      "stats": {
+        "wins": 9,
+        "losses": 15,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -492,8 +531,8 @@
       "league": "NBA",
       "team": "Indiana Pacers",
       "stats": {
-        "wins": 8,
-        "losses": 14,
+        "wins": 9,
+        "losses": 15,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -503,23 +542,10 @@
     },
     {
       "league": "NBA",
-      "team": "Milwaukee Bucks",
+      "team": "Brooklyn Nets",
       "stats": {
-        "wins": 5,
-        "losses": 19,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Atlanta Hawks",
-      "stats": {
-        "wins": 14,
-        "losses": 8,
+        "wins": 7,
+        "losses": 15,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -542,127 +568,10 @@
     },
     {
       "league": "NBA",
-      "team": "Miami Heat",
-      "stats": {
-        "wins": 14,
-        "losses": 7,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Orlando Magic",
-      "stats": {
-        "wins": 11,
-        "losses": 10,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Washington Wizards",
-      "stats": {
-        "wins": 8,
-        "losses": 13,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Denver Nuggets",
-      "stats": {
-        "wins": 12,
-        "losses": 9,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Minnesota Timberwolves",
-      "stats": {
-        "wins": 17,
-        "losses": 6,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Oklahoma City Thunder",
-      "stats": {
-        "wins": 11,
-        "losses": 12,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Portland Trail Blazers",
-      "stats": {
-        "wins": 15,
-        "losses": 8,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Utah Jazz",
-      "stats": {
-        "wins": 6,
-        "losses": 17,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Golden State Warriors",
-      "stats": {
-        "wins": 11,
-        "losses": 10,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Los Angeles Clippers",
+      "team": "Milwaukee Bucks",
       "stats": {
         "wins": 5,
-        "losses": 16,
+        "losses": 19,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -672,49 +581,10 @@
     },
     {
       "league": "NBA",
-      "team": "Los Angeles Lakers",
+      "team": "San Antonio Spurs",
       "stats": {
-        "wins": 18,
+        "wins": 20,
         "losses": 5,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Phoenix Suns",
-      "stats": {
-        "wins": 10,
-        "losses": 12,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Sacramento Kings",
-      "stats": {
-        "wins": 2,
-        "losses": 20,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_nba_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Dallas Mavericks",
-      "stats": {
-        "wins": 12,
-        "losses": 10,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -737,10 +607,101 @@
     },
     {
       "league": "NBA",
+      "team": "Los Angeles Lakers",
+      "stats": {
+        "wins": 18,
+        "losses": 5,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Minnesota Timberwolves",
+      "stats": {
+        "wins": 18,
+        "losses": 6,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
       "team": "Memphis Grizzlies",
       "stats": {
         "wins": 16,
-        "losses": 8,
+        "losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Portland Trail Blazers",
+      "stats": {
+        "wins": 15,
+        "losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Dallas Mavericks",
+      "stats": {
+        "wins": 13,
+        "losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Denver Nuggets",
+      "stats": {
+        "wins": 12,
+        "losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Golden State Warriors",
+      "stats": {
+        "wins": 12,
+        "losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Oklahoma City Thunder",
+      "stats": {
+        "wins": 11,
+        "losses": 12,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -752,8 +713,8 @@
       "league": "NBA",
       "team": "New Orleans Pelicans",
       "stats": {
-        "wins": 5,
-        "losses": 14,
+        "wins": 7,
+        "losses": 16,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -763,10 +724,10 @@
     },
     {
       "league": "NBA",
-      "team": "San Antonio Spurs",
+      "team": "Los Angeles Clippers",
       "stats": {
-        "wins": 19,
-        "losses": 5,
+        "wins": 5,
+        "losses": 16,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -775,102 +736,1367 @@
       }
     },
     {
+      "league": "NBA",
+      "team": "Utah Jazz",
+      "stats": {
+        "wins": 5,
+        "losses": 18,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Sacramento Kings",
+      "stats": {
+        "wins": 2,
+        "losses": 19,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Phoenix Suns",
+      "stats": {
+        "wins": 10,
+        "losses": 12,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Boston Bruins",
+      "stats": {
+        "reg_wins": 13,
+        "ot_so_wins": 4,
+        "reg_losses": 11,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Buffalo Sabres",
+      "stats": {
+        "reg_wins": 11,
+        "ot_so_wins": 2,
+        "reg_losses": 12,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Detroit Red Wings",
+      "stats": {
+        "reg_wins": 8,
+        "ot_so_wins": 2,
+        "reg_losses": 16,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Florida Panthers",
+      "stats": {
+        "reg_wins": 16,
+        "ot_so_wins": 2,
+        "reg_losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Montreal Canadiens",
+      "stats": {
+        "reg_wins": 10,
+        "ot_so_wins": 5,
+        "reg_losses": 12,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Ottawa Senators",
+      "stats": {
+        "reg_wins": 18,
+        "ot_so_wins": 3,
+        "reg_losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Tampa Bay Lightning",
+      "stats": {
+        "reg_wins": 15,
+        "ot_so_wins": 2,
+        "reg_losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Toronto Maple Leafs",
+      "stats": {
+        "reg_wins": 10,
+        "ot_so_wins": 1,
+        "reg_losses": 15,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "stats": {
+        "reg_wins": 21,
+        "ot_so_wins": 2,
+        "reg_losses": 4,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Columbus Blue Jackets",
+      "stats": {
+        "reg_wins": 7,
+        "ot_so_wins": 6,
+        "reg_losses": 14,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New Jersey Devils",
+      "stats": {
+        "reg_wins": 17,
+        "ot_so_wins": 6,
+        "reg_losses": 8,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New York Islanders",
+      "stats": {
+        "reg_wins": 11,
+        "ot_so_wins": 3,
+        "reg_losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New York Rangers",
+      "stats": {
+        "reg_wins": 15,
+        "ot_so_wins": 0,
+        "reg_losses": 14,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Philadelphia Flyers",
+      "stats": {
+        "reg_wins": 9,
+        "ot_so_wins": 1,
+        "reg_losses": 16,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Pittsburgh Penguins",
+      "stats": {
+        "reg_wins": 6,
+        "ot_so_wins": 6,
+        "reg_losses": 17,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Washington Capitals",
+      "stats": {
+        "reg_wins": 13,
+        "ot_so_wins": 2,
+        "reg_losses": 13,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Chicago Blackhawks",
+      "stats": {
+        "reg_wins": 9,
+        "ot_so_wins": 3,
+        "reg_losses": 18,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Colorado Avalanche",
+      "stats": {
+        "reg_wins": 17,
+        "ot_so_wins": 3,
+        "reg_losses": 8,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Dallas Stars",
+      "stats": {
+        "reg_wins": 12,
+        "ot_so_wins": 6,
+        "reg_losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Minnesota Wild",
+      "stats": {
+        "reg_wins": 19,
+        "ot_so_wins": 2,
+        "reg_losses": 6,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Nashville Predators",
+      "stats": {
+        "reg_wins": 12,
+        "ot_so_wins": 3,
+        "reg_losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "St. Louis Blues",
+      "stats": {
+        "reg_wins": 14,
+        "ot_so_wins": 3,
+        "reg_losses": 11,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Utah Mammoth",
+      "stats": {
+        "reg_wins": 11,
+        "ot_so_wins": 5,
+        "reg_losses": 13,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Winnipeg Jets",
+      "stats": {
+        "reg_wins": 12,
+        "ot_so_wins": 3,
+        "reg_losses": 13,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Anaheim Ducks",
+      "stats": {
+        "reg_wins": 13,
+        "ot_so_wins": 1,
+        "reg_losses": 16,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Calgary Flames",
+      "stats": {
+        "reg_wins": 12,
+        "ot_so_wins": 1,
+        "reg_losses": 17,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Edmonton Oilers",
+      "stats": {
+        "reg_wins": 17,
+        "ot_so_wins": 5,
+        "reg_losses": 7,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Los Angeles Kings",
+      "stats": {
+        "reg_wins": 8,
+        "ot_so_wins": 4,
+        "reg_losses": 13,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "San Jose Sharks",
+      "stats": {
+        "reg_wins": 6,
+        "ot_so_wins": 8,
+        "reg_losses": 17,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Seattle Kraken",
+      "stats": {
+        "reg_wins": 11,
+        "ot_so_wins": 3,
+        "reg_losses": 12,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Vancouver Canucks",
+      "stats": {
+        "reg_wins": 3,
+        "ot_so_wins": 3,
+        "reg_losses": 25,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Vegas Golden Knights",
+      "stats": {
+        "reg_wins": 16,
+        "ot_so_wins": 3,
+        "reg_losses": 7,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Arsenal",
+      "stats": {
+        "standings_points": 31,
+        "goal_differential": 10
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Manchester City",
+      "stats": {
+        "standings_points": 27,
+        "goal_differential": 10
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Liverpool",
+      "stats": {
+        "standings_points": 25,
+        "goal_differential": 6
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Brighton & Hove Albion",
+      "stats": {
+        "standings_points": 24,
+        "goal_differential": 16
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Leeds United",
+      "stats": {
+        "standings_points": 23,
+        "goal_differential": 7
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Brentford",
+      "stats": {
+        "standings_points": 22,
+        "goal_differential": 13
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Chelsea",
+      "stats": {
+        "standings_points": 22,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Bournemouth",
+      "stats": {
+        "standings_points": 22,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Hull City",
+      "stats": {
+        "standings_points": 21,
+        "goal_differential": 5
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Tottenham Hotspur",
+      "stats": {
+        "standings_points": 20,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Aston Villa",
+      "stats": {
+        "standings_points": 19,
+        "goal_differential": -2
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Newcastle United",
+      "stats": {
+        "standings_points": 19,
+        "goal_differential": -2
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Everton",
+      "stats": {
+        "standings_points": 18,
+        "goal_differential": -3
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Coventry City",
+      "stats": {
+        "standings_points": 15,
+        "goal_differential": -11
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Nottingham Forest",
+      "stats": {
+        "standings_points": 14,
+        "goal_differential": -5
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Fulham",
+      "stats": {
+        "standings_points": 13,
+        "goal_differential": -3
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Ipswich Town",
+      "stats": {
+        "standings_points": 12,
+        "goal_differential": -10
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Sunderland",
+      "stats": {
+        "standings_points": 12,
+        "goal_differential": -11
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Manchester United",
+      "stats": {
+        "standings_points": 11,
+        "goal_differential": -12
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Crystal Palace",
+      "stats": {
+        "standings_points": 8,
+        "goal_differential": -17
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Glasgow Warriors",
+      "stats": {
+        "table_points": 25,
+        "points_difference": 36,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Sharks",
+      "stats": {
+        "table_points": 24,
+        "points_difference": 47,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Edinburgh",
+      "stats": {
+        "table_points": 24,
+        "points_difference": 33,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Leinster",
+      "stats": {
+        "table_points": 23,
+        "points_difference": 106,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Bulls",
+      "stats": {
+        "table_points": 22,
+        "points_difference": 99,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Stormers",
+      "stats": {
+        "table_points": 22,
+        "points_difference": 51,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Connacht",
+      "stats": {
+        "table_points": 15,
+        "points_difference": -42,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Dragons",
+      "stats": {
+        "table_points": 15,
+        "points_difference": 4,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Munster",
+      "stats": {
+        "table_points": 15,
+        "points_difference": 1,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Cardiff",
+      "stats": {
+        "table_points": 14,
+        "points_difference": -4,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Lions",
+      "stats": {
+        "table_points": 14,
+        "points_difference": -46,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Ulster",
+      "stats": {
+        "table_points": 14,
+        "points_difference": -29,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Benetton",
+      "stats": {
+        "table_points": 13,
+        "points_difference": 11,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Ospreys",
+      "stats": {
+        "table_points": 11,
+        "points_difference": -73,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Scarlets",
+      "stats": {
+        "table_points": 10,
+        "points_difference": -67,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Zebre Parma",
+      "stats": {
+        "table_points": 2,
+        "points_difference": -127,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Real Madrid",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 18,
+        "goal_differential": 12
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Barcelona",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 15,
+        "goal_differential": 12
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Paris Saint-Germain",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 14,
+        "goal_differential": 15
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Como",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 13,
+        "goal_differential": 14
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Real Betis",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 13,
+        "goal_differential": 4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Borussia Dortmund",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 13,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Liverpool",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 12,
+        "goal_differential": 6
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Arsenal",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 11,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Sporting CP",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 11,
+        "goal_differential": 4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Aston Villa",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 10,
+        "goal_differential": 5
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Manchester City",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 10,
+        "goal_differential": 4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Galatasaray",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 10,
+        "goal_differential": 0
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Club Brugge",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 9,
+        "goal_differential": 0
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Villarreal",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 9,
+        "goal_differential": -3
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Fenerbah\u00e7e",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 9,
+        "goal_differential": -4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Inter Milan",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 9,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Porto",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 9,
+        "goal_differential": 1
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Bayern Munich",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 8,
+        "goal_differential": 4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Atl\u00e9tico Madrid",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 8,
+        "goal_differential": 1
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Manchester United",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 8,
+        "goal_differential": 0
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Shakhtar Donetsk",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": 2
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "VfB Stuttgart",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": 0
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "LASK",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": 0
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Viking",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": -2
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Lille",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": -4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Bod\u00f8/Glimt",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": -8
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "RB Leipzig",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 7,
+        "goal_differential": -4
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Roma",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 6,
+        "goal_differential": 2
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Lens",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 6,
+        "goal_differential": -10
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "PSV",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 5,
+        "goal_differential": -5
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Slavia Prague",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 4,
+        "goal_differential": -3
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "AEK Athens",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 4,
+        "goal_differential": -7
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Feyenoord",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 3,
+        "goal_differential": -9
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Sabah FK",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 3,
+        "goal_differential": -11
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Slovan Bratislava",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 0,
+        "goal_differential": -21
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Napoli",
+      "stats": {
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false,
+        "points": 4,
+        "goal_differential": -5
+      }
+    },
+    {
       "league": "NCAAF",
-      "team": "Missouri State Bears",
+      "team": "Alabama Crimson Tide",
+      "stats": {
+        "wins": 9,
+        "reg_season_losses": 3,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Arkansas Razorbacks",
       "stats": {
         "wins": 4,
         "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Missouri Tigers",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Texas A&M Aggies",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Army Black Knights",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "California Golden Bears",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Penn State Nittany Lions",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Hawaii Rainbow Warriors",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Fresno State Bulldogs",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -893,75 +2119,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Wyoming Cowboys",
+      "team": "Florida Gators",
       "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Cincinnati Bearcats",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "North Dakota State Bison",
-      "stats": {
-        "wins": 10,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Boston College Eagles",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Wake Forest Demon Deacons",
-      "stats": {
-        "wins": 12,
-        "reg_season_losses": 1,
-        "playoff_bid": true,
-        "playoff_wins": 0,
-        "playoff_bye": true,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Mississippi State Bulldogs",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
+        "wins": 8,
+        "reg_season_losses": 4,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -984,150 +2145,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "North Carolina Tar Heels",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "North Texas Mean Green",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Akron Zips",
-      "stats": {
-        "wins": 2,
-        "reg_season_losses": 10,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "BYU Cougars",
-      "stats": {
-        "wins": 10,
-        "reg_season_losses": 2,
-        "playoff_bid": true,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "UMass Minutemen",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "UConn Huskies",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Baylor Bears",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Eastern Michigan Eagles",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Michigan State Spartans",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Rice Owls",
-      "stats": {
-        "wins": 2,
-        "reg_season_losses": 10,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Illinois Fighting Illini",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Oregon Ducks",
+      "team": "Kentucky Wildcats",
       "stats": {
         "wins": 8,
         "reg_season_losses": 4,
@@ -1140,20 +2158,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "Jacksonville State Gamecocks",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Virginia Cavaliers",
+      "team": "LSU Tigers",
       "stats": {
         "wins": 7,
         "reg_season_losses": 5,
@@ -1166,9 +2171,9 @@
     },
     {
       "league": "NCAAF",
-      "team": "San Diego State Aztecs",
+      "team": "Mississippi State Bulldogs",
       "stats": {
-        "wins": 6,
+        "wins": 5,
         "reg_season_losses": 7,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -1179,20 +2184,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "Bowling Green Falcons",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Tulsa Golden Hurricane",
+      "team": "Missouri Tigers",
       "stats": {
         "wins": 7,
         "reg_season_losses": 5,
@@ -1205,137 +2197,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "UTEP Miners",
-      "stats": {
-        "wins": 1,
-        "reg_season_losses": 11,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Navy Midshipmen",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Minnesota Golden Gophers",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Iowa Hawkeyes",
-      "stats": {
-        "wins": 10,
-        "reg_season_losses": 2,
-        "playoff_bid": true,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Pittsburgh Panthers",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Toledo Rockets",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 2,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Oregon State Beavers",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Troy Trojans",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "East Carolina Pirates",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Louisiana-Monroe Warhawks",
-      "stats": {
-        "wins": 2,
-        "reg_season_losses": 10,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Florida Gators",
+      "team": "Oklahoma Sooners",
       "stats": {
         "wins": 8,
         "reg_season_losses": 4,
@@ -1348,179 +2210,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Tulane Green Wave",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Northwestern Wildcats",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "USC Trojans",
-      "stats": {
-        "wins": 9,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Charlotte 49ers",
-      "stats": {
-        "wins": 1,
-        "reg_season_losses": 11,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Nebraska Cornhuskers",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Northern Illinois Huskies",
-      "stats": {
-        "wins": 1,
-        "reg_season_losses": 11,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Iowa State Cyclones",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Maryland Terrapins",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "UTSA Roadrunners",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 2,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Washington Huskies",
+      "team": "Ole Miss Rebels",
       "stats": {
         "wins": 8,
         "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "West Virginia Mountaineers",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Purdue Boilermakers",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "NC State Wolfpack",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Nevada Wolf Pack",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -1543,10 +2236,36 @@
     },
     {
       "league": "NCAAF",
-      "team": "New Mexico State Aggies",
+      "team": "Tennessee Volunteers",
       "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
+        "wins": 10,
+        "reg_season_losses": 2,
+        "playoff_bid": true,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Texas Longhorns",
+      "stats": {
+        "wins": 10,
+        "reg_season_losses": 3,
+        "playoff_bid": true,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Texas A&M Aggies",
+      "stats": {
+        "wins": 4,
+        "reg_season_losses": 8,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -1556,13 +2275,182 @@
     },
     {
       "league": "NCAAF",
-      "team": "Notre Dame Fighting Irish",
+      "team": "Vanderbilt Commodores",
+      "stats": {
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Illinois Fighting Illini",
+      "stats": {
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Indiana Hoosiers",
       "stats": {
         "wins": 11,
-        "reg_season_losses": 1,
+        "reg_season_losses": 2,
         "playoff_bid": true,
         "playoff_wins": 0,
-        "playoff_bye": true,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Iowa Hawkeyes",
+      "stats": {
+        "wins": 10,
+        "reg_season_losses": 2,
+        "playoff_bid": true,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Maryland Terrapins",
+      "stats": {
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Michigan Wolverines",
+      "stats": {
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Michigan State Spartans",
+      "stats": {
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Minnesota Golden Gophers",
+      "stats": {
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Nebraska Cornhuskers",
+      "stats": {
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Northwestern Wildcats",
+      "stats": {
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Ohio State Buckeyes",
+      "stats": {
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Oregon Ducks",
+      "stats": {
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Penn State Nittany Lions",
+      "stats": {
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Purdue Boilermakers",
+      "stats": {
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
         "championship_bid": false,
         "championship_win": false
       }
@@ -1595,10 +2483,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Georgia Southern Eagles",
+      "team": "USC Trojans",
       "stats": {
         "wins": 9,
-        "reg_season_losses": 4,
+        "reg_season_losses": 3,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -1608,7 +2496,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "Florida Atlantic Owls",
+      "team": "Washington Huskies",
       "stats": {
         "wins": 8,
         "reg_season_losses": 4,
@@ -1621,7 +2509,176 @@
     },
     {
       "league": "NCAAF",
-      "team": "Marshall Thundering Herd",
+      "team": "Wisconsin Badgers",
+      "stats": {
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Boston College Eagles",
+      "stats": {
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "California Golden Bears",
+      "stats": {
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Clemson Tigers",
+      "stats": {
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Duke Blue Devils",
+      "stats": {
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Florida State Seminoles",
+      "stats": {
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Georgia Tech Yellow Jackets",
+      "stats": {
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Louisville Cardinals",
+      "stats": {
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Miami (FL) Hurricanes",
+      "stats": {
+        "wins": 11,
+        "reg_season_losses": 2,
+        "playoff_bid": true,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "NC State Wolfpack",
+      "stats": {
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "North Carolina Tar Heels",
+      "stats": {
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Pittsburgh Panthers",
+      "stats": {
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "SMU Mustangs",
+      "stats": {
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Stanford Cardinal",
       "stats": {
         "wins": 7,
         "reg_season_losses": 5,
@@ -1647,49 +2704,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Ball State Cardinals",
+      "team": "Virginia Cavaliers",
       "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Temple Owls",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "TCU Horned Frogs",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Central Michigan Chippewas",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
+        "wins": 7,
+        "reg_season_losses": 5,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -1712,140 +2730,23 @@
     },
     {
       "league": "NCAAF",
-      "team": "Middle Tennessee Blue Raiders",
+      "team": "Wake Forest Demon Deacons",
       "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Ohio State Buckeyes",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Sam Houston Bearkats",
-      "stats": {
-        "wins": 1,
-        "reg_season_losses": 11,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Kennesaw State Owls",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Miami (FL) Hurricanes",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 2,
+        "wins": 12,
+        "reg_season_losses": 1,
         "playoff_bid": true,
         "playoff_wins": 0,
-        "playoff_bye": false,
+        "playoff_bye": true,
         "championship_bid": false,
         "championship_win": false
       }
     },
     {
       "league": "NCAAF",
-      "team": "South Alabama Jaguars",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Sacramento State Hornets",
-      "stats": {
-        "wins": 2,
-        "reg_season_losses": 10,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Utah State Aggies",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "UNLV Rebels",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Alabama Crimson Tide",
+      "team": "Arizona Wildcats",
       "stats": {
         "wins": 9,
         "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Michigan Wolverines",
-      "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -1868,306 +2769,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "Georgia Tech Yellow Jackets",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Western Kentucky Hilltoppers",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "New Mexico Lobos",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 2,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "South Florida Bulls",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Liberty Flames",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Kent State Golden Flashes",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Louisiana Tech Bulldogs",
-      "stats": {
-        "wins": 9,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "LSU Tigers",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Clemson Tigers",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Ole Miss Rebels",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Colorado State Rams",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Arkansas State Red Wolves",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "San Jose State Spartans",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "James Madison Dukes",
-      "stats": {
-        "wins": 9,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Washington State Cougars",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Oklahoma Sooners",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Memphis Tigers",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Texas Longhorns",
-      "stats": {
-        "wins": 10,
-        "reg_season_losses": 3,
-        "playoff_bid": true,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Utah Utes",
-      "stats": {
-        "wins": 13,
-        "reg_season_losses": 0,
-        "playoff_bid": true,
-        "playoff_wins": 0,
-        "playoff_bye": true,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Southern Miss Golden Eagles",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Louisville Cardinals",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Appalachian State Mountaineers",
-      "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Louisiana Ragin' Cajuns",
-      "stats": {
-        "wins": 9,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "UAB Blazers",
+      "team": "Baylor Bears",
       "stats": {
         "wins": 6,
         "reg_season_losses": 6,
@@ -2180,11 +2782,11 @@
     },
     {
       "league": "NCAAF",
-      "team": "Wisconsin Badgers",
+      "team": "BYU Cougars",
       "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
+        "wins": 10,
+        "reg_season_losses": 2,
+        "playoff_bid": true,
         "playoff_wins": 0,
         "playoff_bye": false,
         "championship_bid": false,
@@ -2193,23 +2795,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Kansas Jayhawks",
+      "team": "Cincinnati Bearcats",
       "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Ohio Bobcats",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
+        "wins": 6,
+        "reg_season_losses": 6,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -2220,19 +2809,6 @@
     {
       "league": "NCAAF",
       "team": "Colorado Buffaloes",
-      "stats": {
-        "wins": 5,
-        "reg_season_losses": 7,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Florida State Seminoles",
       "stats": {
         "wins": 5,
         "reg_season_losses": 7,
@@ -2258,23 +2834,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Tennessee Volunteers",
+      "team": "Iowa State Cyclones",
       "stats": {
-        "wins": 10,
-        "reg_season_losses": 2,
-        "playoff_bid": true,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Old Dominion Monarchs",
-      "stats": {
-        "wins": 3,
-        "reg_season_losses": 9,
+        "wins": 6,
+        "reg_season_losses": 6,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -2284,37 +2847,11 @@
     },
     {
       "league": "NCAAF",
-      "team": "Vanderbilt Commodores",
+      "team": "Kansas Jayhawks",
       "stats": {
         "wins": 4,
         "reg_season_losses": 8,
         "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Coastal Carolina Chanticleers",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Indiana Hoosiers",
-      "stats": {
-        "wins": 11,
-        "reg_season_losses": 2,
-        "playoff_bid": true,
         "playoff_wins": 0,
         "playoff_bye": false,
         "championship_bid": false,
@@ -2327,6 +2864,32 @@
       "stats": {
         "wins": 4,
         "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Oklahoma State Cowboys",
+      "stats": {
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "TCU Horned Frogs",
+      "stats": {
+        "wins": 5,
+        "reg_season_losses": 7,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -2349,10 +2912,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Buffalo Bulls",
+      "team": "UCF Knights",
       "stats": {
-        "wins": 9,
-        "reg_season_losses": 4,
+        "wins": 6,
+        "reg_season_losses": 6,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -2362,7 +2925,20 @@
     },
     {
       "league": "NCAAF",
-      "team": "FIU Panthers",
+      "team": "Utah Utes",
+      "stats": {
+        "wins": 13,
+        "reg_season_losses": 0,
+        "playoff_bid": true,
+        "playoff_wins": 0,
+        "playoff_bye": true,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "West Virginia Mountaineers",
       "stats": {
         "wins": 5,
         "reg_season_losses": 7,
@@ -2388,10 +2964,10 @@
     },
     {
       "league": "NCAAF",
-      "team": "Stanford Cardinal",
+      "team": "Colorado State Rams",
       "stats": {
-        "wins": 7,
-        "reg_season_losses": 5,
+        "wins": 3,
+        "reg_season_losses": 9,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -2401,7 +2977,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "Delaware Blue Hens",
+      "team": "Fresno State Bulldogs",
       "stats": {
         "wins": 6,
         "reg_season_losses": 6,
@@ -2414,46 +2990,7 @@
     },
     {
       "league": "NCAAF",
-      "team": "Miami (OH) RedHawks",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Western Michigan Broncos",
-      "stats": {
-        "wins": 8,
-        "reg_season_losses": 4,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Arkansas Razorbacks",
-      "stats": {
-        "wins": 4,
-        "reg_season_losses": 8,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Duke Blue Devils",
+      "team": "Oregon State Beavers",
       "stats": {
         "wins": 7,
         "reg_season_losses": 5,
@@ -2466,22 +3003,9 @@
     },
     {
       "league": "NCAAF",
-      "team": "Arizona Wildcats",
+      "team": "San Diego State Aztecs",
       "stats": {
-        "wins": 9,
-        "reg_season_losses": 3,
-        "playoff_bid": false,
-        "playoff_wins": 0,
-        "playoff_bye": false,
-        "championship_bid": false,
-        "championship_win": false
-      }
-    },
-    {
-      "league": "NCAAF",
-      "team": "Georgia State Panthers",
-      "stats": {
-        "wins": 5,
+        "wins": 6,
         "reg_season_losses": 7,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -2505,10 +3029,23 @@
     },
     {
       "league": "NCAAF",
-      "team": "UCF Knights",
+      "team": "Utah State Aggies",
       "stats": {
-        "wins": 6,
-        "reg_season_losses": 6,
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Washington State Cougars",
+      "stats": {
+        "wins": 3,
+        "reg_season_losses": 9,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -2531,7 +3068,85 @@
     },
     {
       "league": "NCAAF",
-      "team": "Oklahoma State Cowboys",
+      "team": "Hawaii Rainbow Warriors",
+      "stats": {
+        "wins": 3,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Nevada Wolf Pack",
+      "stats": {
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "New Mexico Lobos",
+      "stats": {
+        "wins": 11,
+        "reg_season_losses": 2,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "North Dakota State Bison",
+      "stats": {
+        "wins": 10,
+        "reg_season_losses": 2,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Northern Illinois Huskies",
+      "stats": {
+        "wins": 1,
+        "reg_season_losses": 11,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "San Jose State Spartans",
+      "stats": {
+        "wins": 5,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "UNLV Rebels",
       "stats": {
         "wins": 8,
         "reg_season_losses": 4,
@@ -2544,7 +3159,20 @@
     },
     {
       "league": "NCAAF",
-      "team": "SMU Mustangs",
+      "team": "UTEP Miners",
+      "stats": {
+        "wins": 1,
+        "reg_season_losses": 11,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Wyoming Cowboys",
       "stats": {
         "wins": 7,
         "reg_season_losses": 5,
@@ -2557,7 +3185,46 @@
     },
     {
       "league": "NCAAF",
-      "team": "Kentucky Wildcats",
+      "team": "Army Black Knights",
+      "stats": {
+        "wins": 6,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Charlotte 49ers",
+      "stats": {
+        "wins": 1,
+        "reg_season_losses": 11,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "East Carolina Pirates",
+      "stats": {
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
+      }
+    },
+    {
+      "league": "NCAAF",
+      "team": "Florida Atlantic Owls",
       "stats": {
         "wins": 8,
         "reg_season_losses": 4,
@@ -2569,1315 +3236,646 @@
       }
     },
     {
-      "league": "EPL",
-      "team": "Arsenal",
+      "league": "NCAAF",
+      "team": "Memphis Tigers",
       "stats": {
-        "standings_points": 31,
-        "goal_differential": 10
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Aston Villa",
+      "league": "NCAAF",
+      "team": "Navy Midshipmen",
       "stats": {
-        "standings_points": 19,
-        "goal_differential": -2
+        "wins": 5,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Bournemouth",
+      "league": "NCAAF",
+      "team": "North Texas Mean Green",
       "stats": {
-        "standings_points": 22,
-        "goal_differential": 3
+        "wins": 8,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Brentford",
+      "league": "NCAAF",
+      "team": "Rice Owls",
       "stats": {
-        "standings_points": 22,
-        "goal_differential": 13
+        "wins": 2,
+        "reg_season_losses": 10,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Brighton & Hove Albion",
+      "league": "NCAAF",
+      "team": "South Florida Bulls",
       "stats": {
-        "standings_points": 24,
-        "goal_differential": 16
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Chelsea",
+      "league": "NCAAF",
+      "team": "Temple Owls",
       "stats": {
-        "standings_points": 22,
-        "goal_differential": 3
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Coventry City",
+      "league": "NCAAF",
+      "team": "Tulane Green Wave",
       "stats": {
-        "standings_points": 15,
-        "goal_differential": -11
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Crystal Palace",
+      "league": "NCAAF",
+      "team": "Tulsa Golden Hurricane",
       "stats": {
-        "standings_points": 8,
-        "goal_differential": -17
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Everton",
+      "league": "NCAAF",
+      "team": "UAB Blazers",
       "stats": {
-        "standings_points": 18,
-        "goal_differential": -3
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Fulham",
+      "league": "NCAAF",
+      "team": "UTSA Roadrunners",
       "stats": {
-        "standings_points": 13,
-        "goal_differential": -3
+        "wins": 11,
+        "reg_season_losses": 2,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Hull City",
+      "league": "NCAAF",
+      "team": "Notre Dame Fighting Irish",
       "stats": {
-        "standings_points": 21,
-        "goal_differential": 5
+        "wins": 11,
+        "reg_season_losses": 1,
+        "playoff_bid": true,
+        "playoff_wins": 0,
+        "playoff_bye": true,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Ipswich Town",
+      "league": "NCAAF",
+      "team": "UConn Huskies",
       "stats": {
-        "standings_points": 12,
-        "goal_differential": -10
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Leeds United",
+      "league": "NCAAF",
+      "team": "Appalachian State Mountaineers",
       "stats": {
-        "standings_points": 23,
-        "goal_differential": 7
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Liverpool",
+      "league": "NCAAF",
+      "team": "Arkansas State Red Wolves",
       "stats": {
-        "standings_points": 25,
-        "goal_differential": 6
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Manchester City",
+      "league": "NCAAF",
+      "team": "Coastal Carolina Chanticleers",
       "stats": {
-        "standings_points": 27,
-        "goal_differential": 10
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Manchester United",
+      "league": "NCAAF",
+      "team": "Georgia Southern Eagles",
       "stats": {
-        "standings_points": 11,
-        "goal_differential": -12
+        "wins": 9,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Newcastle United",
+      "league": "NCAAF",
+      "team": "Georgia State Panthers",
       "stats": {
-        "standings_points": 19,
-        "goal_differential": -2
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Nottingham Forest",
+      "league": "NCAAF",
+      "team": "James Madison Dukes",
       "stats": {
-        "standings_points": 14,
-        "goal_differential": -5
+        "wins": 9,
+        "reg_season_losses": 3,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Sunderland",
+      "league": "NCAAF",
+      "team": "Louisiana Ragin' Cajuns",
       "stats": {
-        "standings_points": 12,
-        "goal_differential": -11
+        "wins": 9,
+        "reg_season_losses": 3,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "EPL",
-      "team": "Tottenham Hotspur",
+      "league": "NCAAF",
+      "team": "Louisiana-Monroe Warhawks",
       "stats": {
-        "standings_points": 20,
-        "goal_differential": 3
+        "wins": 2,
+        "reg_season_losses": 10,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Paris Saint-Germain",
+      "league": "NCAAF",
+      "team": "Louisiana Tech Bulldogs",
       "stats": {
-        "points": 13,
-        "goal_differential": 15,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 9,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Bayern Munich",
+      "league": "NCAAF",
+      "team": "Marshall Thundering Herd",
       "stats": {
-        "points": 8,
-        "goal_differential": 6,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Real Madrid",
+      "league": "NCAAF",
+      "team": "Old Dominion Monarchs",
       "stats": {
-        "points": 15,
-        "goal_differential": 10,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Liverpool",
+      "league": "NCAAF",
+      "team": "South Alabama Jaguars",
       "stats": {
-        "points": 12,
-        "goal_differential": 7,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Inter Milan",
+      "league": "NCAAF",
+      "team": "Southern Miss Golden Eagles",
       "stats": {
-        "points": 9,
-        "goal_differential": 4,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Manchester City",
+      "league": "NCAAF",
+      "team": "Troy Trojans",
       "stats": {
-        "points": 10,
-        "goal_differential": 5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Arsenal",
+      "league": "NCAAF",
+      "team": "Akron Zips",
       "stats": {
-        "points": 11,
-        "goal_differential": 5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 2,
+        "reg_season_losses": 10,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Barcelona",
+      "league": "NCAAF",
+      "team": "Ball State Cardinals",
       "stats": {
-        "points": 12,
-        "goal_differential": 11,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Atlético Madrid",
+      "league": "NCAAF",
+      "team": "Bowling Green Falcons",
       "stats": {
-        "points": 7,
-        "goal_differential": 1,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Borussia Dortmund",
+      "league": "NCAAF",
+      "team": "Buffalo Bulls",
       "stats": {
-        "points": 10,
-        "goal_differential": 2,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 9,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Roma",
+      "league": "NCAAF",
+      "team": "Central Michigan Chippewas",
       "stats": {
-        "points": 5,
-        "goal_differential": 2,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Sporting CP",
+      "league": "NCAAF",
+      "team": "Eastern Michigan Eagles",
       "stats": {
-        "points": 10,
-        "goal_differential": 4,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Aston Villa",
+      "league": "NCAAF",
+      "team": "Kent State Golden Flashes",
       "stats": {
-        "points": 9,
-        "goal_differential": 5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Porto",
+      "league": "NCAAF",
+      "team": "Miami (OH) RedHawks",
       "stats": {
-        "points": 6,
-        "goal_differential": 0,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Manchester United",
+      "league": "NCAAF",
+      "team": "Ohio Bobcats",
       "stats": {
-        "points": 7,
-        "goal_differential": 0,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Club Brugge",
+      "league": "NCAAF",
+      "team": "Sacramento State Hornets",
       "stats": {
-        "points": 9,
-        "goal_differential": 1,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 2,
+        "reg_season_losses": 10,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Real Betis",
+      "league": "NCAAF",
+      "team": "Toledo Rockets",
       "stats": {
-        "points": 12,
-        "goal_differential": 4,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 11,
+        "reg_season_losses": 2,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "PSV",
+      "league": "NCAAF",
+      "team": "UMass Minutemen",
       "stats": {
-        "points": 4,
-        "goal_differential": -5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Feyenoord",
+      "league": "NCAAF",
+      "team": "Western Michigan Broncos",
       "stats": {
-        "points": 3,
-        "goal_differential": -8,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 8,
+        "reg_season_losses": 4,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Lille",
+      "league": "NCAAF",
+      "team": "Delaware Blue Hens",
       "stats": {
-        "points": 4,
-        "goal_differential": -5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Bodø/Glimt",
+      "league": "NCAAF",
+      "team": "FIU Panthers",
       "stats": {
-        "points": 7,
-        "goal_differential": -4,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 5,
+        "reg_season_losses": 7,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Napoli",
+      "league": "NCAAF",
+      "team": "Jacksonville State Gamecocks",
       "stats": {
-        "points": 4,
-        "goal_differential": -5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 10,
+        "reg_season_losses": 3,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "RB Leipzig",
+      "league": "NCAAF",
+      "team": "Kennesaw State Owls",
       "stats": {
-        "points": 6,
-        "goal_differential": -4,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 6,
+        "reg_season_losses": 6,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Villarreal",
+      "league": "NCAAF",
+      "team": "Liberty Flames",
       "stats": {
-        "points": 6,
-        "goal_differential": -5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 11,
+        "reg_season_losses": 2,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Shakhtar Donetsk",
+      "league": "NCAAF",
+      "team": "Middle Tennessee Blue Raiders",
       "stats": {
-        "points": 4,
-        "goal_differential": -1,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 7,
+        "reg_season_losses": 5,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Galatasaray",
+      "league": "NCAAF",
+      "team": "Missouri State Bears",
       "stats": {
-        "points": 9,
-        "goal_differential": 0,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Fenerbahçe",
+      "league": "NCAAF",
+      "team": "New Mexico State Aggies",
       "stats": {
-        "points": 8,
-        "goal_differential": -4,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 3,
+        "reg_season_losses": 9,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Slavia Prague",
+      "league": "NCAAF",
+      "team": "Sam Houston Bearkats",
       "stats": {
-        "points": 1,
-        "goal_differential": -5,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
+        "wins": 1,
+        "reg_season_losses": 11,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
-      "league": "UCL",
-      "team": "Slovan Bratislava",
+      "league": "NCAAF",
+      "team": "Western Kentucky Hilltoppers",
       "stats": {
-        "points": 0,
-        "goal_differential": -18,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "VfB Stuttgart",
-      "stats": {
-        "points": 7,
-        "goal_differential": 1,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "LASK",
-      "stats": {
-        "points": 6,
-        "goal_differential": 0,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Como",
-      "stats": {
-        "points": 12,
-        "goal_differential": 14,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Lens",
-      "stats": {
-        "points": 3,
-        "goal_differential": -14,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Sabah FK",
-      "stats": {
-        "points": 3,
-        "goal_differential": -9,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Viking",
-      "stats": {
-        "points": 4,
-        "goal_differential": -3,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "AEK Athens",
-      "stats": {
-        "points": 3,
-        "goal_differential": -7,
-        "made_final_24": false,
-        "made_final_16": false,
-        "made_final_8": false,
-        "made_final_4": false,
-        "made_final_2": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Leinster",
-      "stats": {
-        "table_points": 23,
-        "points_difference": 106,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Munster",
-      "stats": {
-        "table_points": 15,
-        "points_difference": 1,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Connacht",
-      "stats": {
-        "table_points": 15,
-        "points_difference": -42,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Ulster",
-      "stats": {
-        "table_points": 9,
-        "points_difference": -39,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Cardiff",
-      "stats": {
-        "table_points": 14,
-        "points_difference": -4,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Ospreys",
-      "stats": {
-        "table_points": 11,
-        "points_difference": -35,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Scarlets",
-      "stats": {
-        "table_points": 9,
-        "points_difference": -57,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Dragons",
-      "stats": {
-        "table_points": 15,
-        "points_difference": 4,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Bulls",
-      "stats": {
-        "table_points": 22,
-        "points_difference": 99,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Lions",
-      "stats": {
-        "table_points": 14,
-        "points_difference": -46,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Sharks",
-      "stats": {
-        "table_points": 24,
-        "points_difference": 47,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Stormers",
-      "stats": {
-        "table_points": 22,
-        "points_difference": 51,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Edinburgh",
-      "stats": {
-        "table_points": 24,
-        "points_difference": 33,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Glasgow Warriors",
-      "stats": {
-        "table_points": 25,
-        "points_difference": 36,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Benetton",
-      "stats": {
-        "table_points": 11,
-        "points_difference": 11,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Zebre Parma",
-      "stats": {
-        "table_points": 2,
-        "points_difference": -106,
-        "made_playoffs": false,
-        "won_quarterfinal": false,
-        "won_semifinal": false,
-        "won_final": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Boston Bruins",
-      "stats": {
-        "reg_wins": 12,
-        "reg_losses": 9,
-        "ot_so_wins": 4,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Buffalo Sabres",
-      "stats": {
-        "reg_wins": 9,
-        "reg_losses": 11,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Detroit Red Wings",
-      "stats": {
-        "reg_wins": 8,
-        "reg_losses": 13,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Florida Panthers",
-      "stats": {
-        "reg_wins": 15,
-        "reg_losses": 9,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Montreal Canadiens",
-      "stats": {
-        "reg_wins": 9,
-        "reg_losses": 9,
-        "ot_so_wins": 5,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Ottawa Senators",
-      "stats": {
-        "reg_wins": 15,
-        "reg_losses": 9,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Tampa Bay Lightning",
-      "stats": {
-        "reg_wins": 15,
-        "reg_losses": 8,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Toronto Maple Leafs",
-      "stats": {
-        "reg_wins": 9,
-        "reg_losses": 14,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Carolina Hurricanes",
-      "stats": {
-        "reg_wins": 20,
-        "reg_losses": 4,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Columbus Blue Jackets",
-      "stats": {
-        "reg_wins": 5,
-        "reg_losses": 14,
-        "ot_so_wins": 5,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "New Jersey Devils",
-      "stats": {
-        "reg_wins": 15,
-        "reg_losses": 8,
-        "ot_so_wins": 6,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "New York Islanders",
-      "stats": {
-        "reg_wins": 10,
-        "reg_losses": 9,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "New York Rangers",
-      "stats": {
-        "reg_wins": 13,
-        "reg_losses": 12,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Philadelphia Flyers",
-      "stats": {
-        "reg_wins": 9,
-        "reg_losses": 14,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Pittsburgh Penguins",
-      "stats": {
-        "reg_wins": 4,
-        "reg_losses": 16,
-        "ot_so_wins": 5,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Washington Capitals",
-      "stats": {
-        "reg_wins": 11,
-        "reg_losses": 12,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Chicago Blackhawks",
-      "stats": {
-        "reg_wins": 8,
-        "reg_losses": 14,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Colorado Avalanche",
-      "stats": {
-        "reg_wins": 17,
-        "reg_losses": 7,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Dallas Stars",
-      "stats": {
-        "reg_wins": 10,
-        "reg_losses": 8,
-        "ot_so_wins": 6,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Minnesota Wild",
-      "stats": {
-        "reg_wins": 18,
-        "reg_losses": 5,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Nashville Predators",
-      "stats": {
-        "reg_wins": 11,
-        "reg_losses": 6,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "St. Louis Blues",
-      "stats": {
-        "reg_wins": 12,
-        "reg_losses": 10,
-        "ot_so_wins": 2,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Utah Mammoth",
-      "stats": {
-        "reg_wins": 11,
-        "reg_losses": 11,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Winnipeg Jets",
-      "stats": {
-        "reg_wins": 11,
-        "reg_losses": 10,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Anaheim Ducks",
-      "stats": {
-        "reg_wins": 11,
-        "reg_losses": 15,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Calgary Flames",
-      "stats": {
-        "reg_wins": 10,
-        "reg_losses": 15,
-        "ot_so_wins": 1,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Edmonton Oilers",
-      "stats": {
-        "reg_wins": 14,
-        "reg_losses": 7,
-        "ot_so_wins": 4,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Los Angeles Kings",
-      "stats": {
-        "reg_wins": 7,
-        "reg_losses": 12,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "San Jose Sharks",
-      "stats": {
-        "reg_wins": 5,
-        "reg_losses": 15,
-        "ot_so_wins": 7,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Seattle Kraken",
-      "stats": {
-        "reg_wins": 9,
-        "reg_losses": 10,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Vancouver Canucks",
-      "stats": {
-        "reg_wins": 3,
-        "reg_losses": 21,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Vegas Golden Knights",
-      "stats": {
-        "reg_wins": 13,
-        "reg_losses": 7,
-        "ot_so_wins": 3,
-        "made_playoffs": false,
-        "won_round1": false,
-        "won_round2": false,
-        "won_conf_champ": false,
-        "won_cup": false
+        "wins": 4,
+        "reg_season_losses": 8,
+        "playoff_bid": false,
+        "playoff_wins": 0,
+        "playoff_bye": false,
+        "championship_bid": false,
+        "championship_win": false
       }
     },
     {
       "league": "NCAAMB",
       "team": "Alabama Crimson Tide",
       "stats": {
-        "wins": 6,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3888,15 +3886,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Arizona Wildcats",
       "stats": {
-        "wins": 8,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3907,15 +3905,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Arkansas Razorbacks",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3926,15 +3924,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Auburn Tigers",
       "stats": {
-        "wins": 5,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3945,15 +3943,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "BYU Cougars",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3964,15 +3962,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Creighton Bluejays",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3983,15 +3981,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Duke Blue Devils",
       "stats": {
-        "wins": 7,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4002,15 +4000,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Florida Gators",
       "stats": {
-        "wins": 8,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4021,15 +4019,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Furman Paladins",
       "stats": {
-        "wins": 9,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4040,15 +4038,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Georgia Bulldogs",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4059,15 +4057,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Gonzaga Bulldogs",
       "stats": {
-        "wins": 6,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4078,15 +4076,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "High Point Panthers",
       "stats": {
-        "wins": 8,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4097,15 +4095,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 0
       }
     },
     {
       "league": "NCAAMB",
       "team": "Houston Cougars",
       "stats": {
-        "wins": 10,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4116,15 +4114,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAMB",
       "team": "Illinois Fighting Illini",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4135,15 +4133,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Indiana Hoosiers",
       "stats": {
-        "wins": 11,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4154,15 +4152,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAMB",
       "team": "Iowa State Cyclones",
       "stats": {
-        "wins": 3,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4173,15 +4171,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 3,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Kansas Jayhawks",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4192,15 +4190,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Kentucky Wildcats",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4211,15 +4209,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Louisville Cardinals",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4230,15 +4228,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Marquette Golden Eagles",
       "stats": {
-        "wins": 6,
-        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4249,15 +4247,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 5,
+        "losses": 4
       }
     },
     {
       "league": "NCAAMB",
       "team": "Miami (FL) Hurricanes",
       "stats": {
-        "wins": 9,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4268,15 +4266,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Michigan State Spartans",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4287,15 +4285,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Michigan Wolverines",
       "stats": {
-        "wins": 6,
-        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4306,15 +4304,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 4
       }
     },
     {
       "league": "NCAAMB",
       "team": "Missouri Tigers",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4325,15 +4323,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Nebraska Cornhuskers",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4344,15 +4342,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "North Carolina Tar Heels",
       "stats": {
-        "wins": 5,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4363,15 +4361,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 5,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Ohio State Buckeyes",
       "stats": {
-        "wins": 6,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4382,15 +4380,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Providence Friars",
       "stats": {
-        "wins": 7,
-        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4401,15 +4399,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 4
       }
     },
     {
       "league": "NCAAMB",
       "team": "Purdue Boilermakers",
       "stats": {
-        "wins": 5,
-        "losses": 6,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4420,15 +4418,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 5,
+        "losses": 6
       }
     },
     {
       "league": "NCAAMB",
       "team": "Saint Louis Billikens",
       "stats": {
-        "wins": 4,
-        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4439,15 +4437,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 4,
+        "losses": 4
       }
     },
     {
       "league": "NCAAMB",
       "team": "St. John's Red Storm",
       "stats": {
-        "wins": 10,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4458,15 +4456,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "TCU Horned Frogs",
       "stats": {
-        "wins": 6,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4477,15 +4475,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Tennessee Volunteers",
       "stats": {
-        "wins": 8,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4496,15 +4494,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "league": "NCAAMB",
       "team": "Texas A&M Aggies",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4515,15 +4513,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Texas Longhorns",
       "stats": {
-        "wins": 10,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4534,15 +4532,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 0
       }
     },
     {
       "league": "NCAAMB",
       "team": "Texas Tech Red Raiders",
       "stats": {
-        "wins": 7,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4553,15 +4551,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "UCLA Bruins",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4572,15 +4570,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "UConn Huskies",
       "stats": {
-        "wins": 5,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4591,15 +4589,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "USC Trojans",
       "stats": {
-        "wins": 10,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4610,15 +4608,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 1
       }
     },
     {
       "league": "NCAAMB",
       "team": "Vanderbilt Commodores",
       "stats": {
-        "wins": 10,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4629,15 +4627,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAMB",
       "team": "Villanova Wildcats",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4648,15 +4646,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAMB",
       "team": "Virginia Cavaliers",
       "stats": {
-        "wins": 10,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4667,15 +4665,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Alabama Crimson Tide",
       "stats": {
-        "wins": 10,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4686,15 +4684,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Baylor Bears",
       "stats": {
-        "wins": 10,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4705,15 +4703,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Clemson Tigers",
       "stats": {
-        "wins": 9,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4724,15 +4722,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Columbia Lions",
       "stats": {
-        "wins": 8,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4743,15 +4741,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Duke Blue Devils",
       "stats": {
-        "wins": 6,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4762,15 +4760,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Fairfield Stags",
       "stats": {
-        "wins": 6,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4781,15 +4779,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Illinois Fighting Illini",
       "stats": {
-        "wins": 7,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4800,15 +4798,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Iowa Hawkeyes",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4819,15 +4817,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Kansas Jayhawks",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4838,15 +4836,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Kentucky Wildcats",
       "stats": {
-        "wins": 10,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4857,15 +4855,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "LSU Tigers",
       "stats": {
-        "wins": 11,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4876,15 +4874,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 11,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Louisville Cardinals",
       "stats": {
-        "wins": 12,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4895,15 +4893,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 12,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Marquette Golden Eagles",
       "stats": {
-        "wins": 5,
-        "losses": 6,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4914,15 +4912,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 5,
+        "losses": 6
       }
     },
     {
       "league": "NCAAWB",
       "team": "Maryland Terrapins",
       "stats": {
-        "wins": 7,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4933,15 +4931,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Michigan State Spartans",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4952,15 +4950,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Michigan Wolverines",
       "stats": {
-        "wins": 9,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4971,15 +4969,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Minnesota Golden Gophers",
       "stats": {
-        "wins": 11,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4990,15 +4988,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Mississippi State Bulldogs",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5009,15 +5007,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Murray State Racers",
       "stats": {
-        "wins": 6,
-        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5028,15 +5026,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 6,
+        "losses": 4
       }
     },
     {
       "league": "NCAAWB",
       "team": "NC State Wolfpack",
       "stats": {
-        "wins": 8,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5047,15 +5045,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Nebraska Cornhuskers",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5066,15 +5064,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "North Carolina Tar Heels",
       "stats": {
-        "wins": 8,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5085,15 +5083,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Notre Dame Fighting Irish",
       "stats": {
-        "wins": 9,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5104,15 +5102,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Ohio State Buckeyes",
       "stats": {
-        "wins": 8,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5123,15 +5121,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Oklahoma Sooners",
       "stats": {
-        "wins": 8,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5142,15 +5140,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Oklahoma State Cowboys",
       "stats": {
-        "wins": 7,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5161,15 +5159,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Ole Miss Rebels",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5180,15 +5178,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Oregon Ducks",
       "stats": {
-        "wins": 3,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5199,15 +5197,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "South Carolina Gamecocks",
       "stats": {
-        "wins": 11,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5218,15 +5216,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 11,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "St. John's Red Storm",
       "stats": {
-        "wins": 5,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5237,15 +5235,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 5,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "TCU Horned Frogs",
       "stats": {
-        "wins": 11,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5256,15 +5254,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 11,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Texas Longhorns",
       "stats": {
-        "wins": 10,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5275,15 +5273,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Texas Tech Red Raiders",
       "stats": {
-        "wins": 8,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5294,15 +5292,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "UCLA Bruins",
       "stats": {
-        "wins": 9,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5313,15 +5311,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "UConn Huskies",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5332,15 +5330,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "USC Trojans",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5351,15 +5349,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "Vanderbilt Commodores",
       "stats": {
-        "wins": 9,
-        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5370,15 +5368,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 2
       }
     },
     {
       "league": "NCAAWB",
       "team": "Villanova Wildcats",
       "stats": {
-        "wins": 5,
-        "losses": 5,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5389,15 +5387,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 5,
+        "losses": 5
       }
     },
     {
       "league": "NCAAWB",
       "team": "Virginia Cavaliers",
       "stats": {
-        "wins": 7,
-        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5408,15 +5406,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "league": "NCAAWB",
       "team": "Virginia Tech Hokies",
       "stats": {
-        "wins": 10,
-        "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5427,15 +5425,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 10,
+        "losses": 0
       }
     },
     {
       "league": "NCAAWB",
       "team": "Washington Huskies",
       "stats": {
-        "wins": 8,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5446,15 +5444,15 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 8,
+        "losses": 1
       }
     },
     {
       "league": "NCAAWB",
       "team": "West Virginia Mountaineers",
       "stats": {
-        "wins": 9,
-        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5465,7 +5463,9 @@
         "won_sweet_16": false,
         "won_elite_8": false,
         "won_final_4": false,
-        "won_championship": false
+        "won_championship": false,
+        "wins": 9,
+        "losses": 1
       }
     }
   ]
