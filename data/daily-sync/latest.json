@@ -714,7 +714,7 @@
       "team": "New Orleans Pelicans",
       "stats": {
         "wins": 7,
-        "losses": 16,
+        "losses": 18,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -727,7 +727,7 @@
       "team": "Los Angeles Clippers",
       "stats": {
         "wins": 5,
-        "losses": 16,
+        "losses": 18,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -739,7 +739,7 @@
       "league": "NBA",
       "team": "Utah Jazz",
       "stats": {
-        "wins": 5,
+        "wins": 6,
         "losses": 18,
         "made_playoffs": false,
         "won_round1": false,
@@ -753,7 +753,7 @@
       "team": "Sacramento Kings",
       "stats": {
         "wins": 2,
-        "losses": 19,
+        "losses": 20,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -766,7 +766,7 @@
       "team": "Phoenix Suns",
       "stats": {
         "wins": 10,
-        "losses": 12,
+        "losses": 13,
         "made_playoffs": false,
         "won_round1": false,
         "won_round2": false,
@@ -2303,7 +2303,7 @@
       "league": "NCAAF",
       "team": "Indiana Hoosiers",
       "stats": {
-        "wins": 11,
+        "wins": 12,
         "reg_season_losses": 2,
         "playoff_bid": true,
         "playoff_wins": 0,
@@ -4230,7 +4230,7 @@
         "won_final_4": false,
         "won_championship": false,
         "wins": 7,
-        "losses": 2
+        "losses": 3
       }
     },
     {
