@@ -1,98 +1,125 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "games": [
     {
-      "league": "NHL",
-      "home_team": "Boston Bruins",
-      "away_team": "Florida Panthers",
+      "league": "NBA",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "venue": "TD Garden",
       "time_label": "7:00 PM ET"
     },
     {
-      "league": "NHL",
-      "home_team": "Pittsburgh Penguins",
-      "away_team": "Tampa Bay Lightning",
+      "league": "NBA",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Los Angeles Clippers",
+      "venue": "Spectrum Center",
       "time_label": "7:00 PM ET"
     },
     {
+      "league": "NBA",
+      "home_team": "Detroit Pistons",
+      "away_team": "Phoenix Suns",
+      "venue": "Little Caesars Arena",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Indiana Pacers",
+      "away_team": "Golden State Warriors",
+      "venue": "Gainbridge Fieldhouse"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Orlando Magic",
+      "away_team": "Cleveland Cavaliers",
+      "venue": "Kia Center"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Dallas Mavericks",
+      "venue": "Barclays Center",
+      "time_label": "7:30 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Toronto Raptors",
+      "away_team": "San Antonio Spurs",
+      "venue": "Scotiabank Arena",
+      "time_label": "7:30 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Chicago Bulls",
+      "away_team": "Utah Jazz",
+      "venue": "United Center"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Miami Heat",
+      "venue": "FedExForum",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "New York Knicks",
+      "venue": "Smoothie King Center",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Sacramento Kings",
+      "venue": "Paycom Center"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Houston Rockets",
+      "away_team": "Milwaukee Bucks",
+      "venue": "Toyota Center"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Los Angeles Lakers",
+      "venue": "Target Center"
+    },
+    {
       "league": "NHL",
-      "home_team": "New Jersey Devils",
+      "home_team": "Philadelphia Flyers",
       "away_team": "New York Rangers",
-      "time_label": "7:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Buffalo Sabres",
-      "away_team": "Calgary Flames",
-      "time_label": "7:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Columbus Blue Jackets",
-      "away_team": "Carolina Hurricanes",
-      "time_label": "7:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Detroit Red Wings",
-      "away_team": "Los Angeles Kings",
+      "venue": "Wells Fargo Center",
       "time_label": "7:30 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "St. Louis Blues",
-      "away_team": "Winnipeg Jets",
-      "time_label": "8:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Nashville Predators",
-      "away_team": "Seattle Kraken",
-      "time_label": "8:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Minnesota Wild",
-      "away_team": "Toronto Maple Leafs",
-      "time_label": "8:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Utah Mammoth",
+      "home_team": "Colorado Avalanche",
       "away_team": "New York Islanders",
+      "venue": "Ball Arena",
       "time_label": "9:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "Dallas Stars",
-      "away_team": "Washington Capitals",
-      "time_label": "9:30 PM ET"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "San Antonio Spurs",
-      "venue": "Rocket Arena",
-      "time_label": "8:00 PM ET"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Denver Nuggets",
-      "time_label": "11:00 PM ET"
-    },
-    {
-      "league": "NCAAF",
-      "home_team": "Tulsa Golden Hurricane",
-      "away_team": "Kennesaw State Owls",
-      "venue": "Cramton Bowl, Montgomery, AL",
-      "time_label": "5:30 PM ET"
-    },
-    {
-      "league": "NCAAF",
-      "home_team": "North Texas Mean Green",
-      "away_team": "Buffalo Bulls",
-      "venue": "Ford Center at The Star, Frisco, TX",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Vancouver Canucks",
+      "venue": "Honda Center",
       "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Vegas Golden Knights",
+      "away_team": "San Jose Sharks",
+      "venue": "T-Mobile Arena",
+      "time_label": "10:00 PM ET"
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Fresno State Bulldogs",
+      "away_team": "South Alabama Jaguars",
+      "venue": "Hiram Bithorn Stadium",
+      "time_label": "7:30 PM ET (San Juan Bowl)"
     }
   ]
 }
