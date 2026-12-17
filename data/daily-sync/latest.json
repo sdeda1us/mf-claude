@@ -1,553 +1,1225 @@
 {
   "entries": [
     {
-      "league": "EPL",
-      "team": "Arsenal",
+      "league": "NHL",
+      "team": "Anaheim Ducks",
       "stats": {
-        "goal_differential": 13,
-        "standings_points": 34
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Aston Villa",
-      "stats": {
-        "goal_differential": 4,
-        "standings_points": 22
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Bournemouth",
-      "stats": {
-        "goal_differential": 0,
-        "standings_points": 22
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Brentford",
-      "stats": {
-        "goal_differential": 15,
-        "standings_points": 25
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Brighton & Hove Albion",
-      "stats": {
-        "goal_differential": 17,
-        "standings_points": 27
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Chelsea",
-      "stats": {
-        "goal_differential": 3,
-        "standings_points": 23
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Coventry City",
-      "stats": {
-        "goal_differential": -17,
-        "standings_points": 15
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Crystal Palace",
-      "stats": {
-        "goal_differential": -16,
-        "standings_points": 11
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Everton",
-      "stats": {
-        "goal_differential": -4,
-        "standings_points": 18
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Fulham",
-      "stats": {
-        "goal_differential": -5,
-        "standings_points": 13
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Hull City",
-      "stats": {
-        "goal_differential": 7,
-        "standings_points": 24
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Ipswich Town",
-      "stats": {
-        "goal_differential": -13,
-        "standings_points": 12
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Leeds United",
-      "stats": {
-        "goal_differential": 7,
-        "standings_points": 24
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Liverpool",
-      "stats": {
-        "goal_differential": 6,
-        "standings_points": 26
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Manchester City",
-      "stats": {
-        "goal_differential": 10,
-        "standings_points": 28
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Manchester United",
-      "stats": {
-        "goal_differential": -13,
-        "standings_points": 11
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Newcastle United",
-      "stats": {
-        "goal_differential": 1,
-        "standings_points": 22
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Nottingham Forest",
-      "stats": {
-        "goal_differential": -5,
-        "standings_points": 15
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Sunderland",
-      "stats": {
-        "goal_differential": -11,
-        "standings_points": 13
-      }
-    },
-    {
-      "league": "EPL",
-      "team": "Tottenham Hotspur",
-      "stats": {
-        "goal_differential": 1,
-        "standings_points": 20
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Atlanta Hawks",
-      "stats": {
-        "losses": 9,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
+        "ot_so_wins": 2,
         "won_round1": false,
-        "wins": 15,
-        "won_conf_champ": false
+        "won_round2": false,
+        "reg_wins": 14,
+        "made_playoffs": false,
+        "reg_losses": 19,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Boston Bruins",
+      "stats": {
+        "ot_so_wins": 4,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 14,
+        "made_playoffs": false,
+        "reg_losses": 14,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Buffalo Sabres",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 11,
+        "made_playoffs": false,
+        "reg_losses": 18,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Calgary Flames",
+      "stats": {
+        "ot_so_wins": 1,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 13,
+        "made_playoffs": false,
+        "reg_losses": 20,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Carolina Hurricanes",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 22,
+        "made_playoffs": false,
+        "reg_losses": 7,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Chicago Blackhawks",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 9,
+        "made_playoffs": false,
+        "reg_losses": 22,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Colorado Avalanche",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 17,
+        "made_playoffs": false,
+        "reg_losses": 13,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Columbus Blue Jackets",
+      "stats": {
+        "ot_so_wins": 6,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 8,
+        "made_playoffs": false,
+        "reg_losses": 17,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Dallas Stars",
+      "stats": {
+        "ot_so_wins": 6,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 14,
+        "made_playoffs": false,
+        "reg_losses": 11,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Detroit Red Wings",
+      "stats": {
+        "ot_so_wins": 2,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 8,
+        "made_playoffs": false,
+        "reg_losses": 22,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Edmonton Oilers",
+      "stats": {
+        "ot_so_wins": 6,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 18,
+        "made_playoffs": false,
+        "reg_losses": 12,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Florida Panthers",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 17,
+        "made_playoffs": false,
+        "reg_losses": 13,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Los Angeles Kings",
+      "stats": {
+        "ot_so_wins": 4,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 9,
+        "made_playoffs": false,
+        "reg_losses": 17,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Minnesota Wild",
+      "stats": {
+        "ot_so_wins": 2,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 20,
+        "made_playoffs": false,
+        "reg_losses": 13,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Montreal Canadiens",
+      "stats": {
+        "ot_so_wins": 5,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 11,
+        "made_playoffs": false,
+        "reg_losses": 18,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Nashville Predators",
+      "stats": {
+        "ot_so_wins": 4,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 13,
+        "made_playoffs": false,
+        "reg_losses": 16,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New Jersey Devils",
+      "stats": {
+        "ot_so_wins": 6,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 19,
+        "made_playoffs": false,
+        "reg_losses": 8,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New York Islanders",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 11,
+        "made_playoffs": false,
+        "reg_losses": 18,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "New York Rangers",
+      "stats": {
+        "ot_so_wins": 1,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 16,
+        "made_playoffs": false,
+        "reg_losses": 16,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Ottawa Senators",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 19,
+        "made_playoffs": false,
+        "reg_losses": 13,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Philadelphia Flyers",
+      "stats": {
+        "ot_so_wins": 1,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 10,
+        "made_playoffs": false,
+        "reg_losses": 23,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Pittsburgh Penguins",
+      "stats": {
+        "ot_so_wins": 7,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 6,
+        "made_playoffs": false,
+        "reg_losses": 20,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "San Jose Sharks",
+      "stats": {
+        "ot_so_wins": 8,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 8,
+        "made_playoffs": false,
+        "reg_losses": 21,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Seattle Kraken",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 11,
+        "made_playoffs": false,
+        "reg_losses": 17,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "St. Louis Blues",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 14,
+        "made_playoffs": false,
+        "reg_losses": 17,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Tampa Bay Lightning",
+      "stats": {
+        "ot_so_wins": 2,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 16,
+        "made_playoffs": false,
+        "reg_losses": 14,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Toronto Maple Leafs",
+      "stats": {
+        "ot_so_wins": 2,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 10,
+        "made_playoffs": false,
+        "reg_losses": 22,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Utah Mammoth",
+      "stats": {
+        "ot_so_wins": 6,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 13,
+        "made_playoffs": false,
+        "reg_losses": 16,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Vancouver Canucks",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 4,
+        "made_playoffs": false,
+        "reg_losses": 29,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Vegas Golden Knights",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 16,
+        "made_playoffs": false,
+        "reg_losses": 15,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Washington Capitals",
+      "stats": {
+        "ot_so_wins": 2,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 15,
+        "made_playoffs": false,
+        "reg_losses": 13,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NHL",
+      "team": "Winnipeg Jets",
+      "stats": {
+        "ot_so_wins": 3,
+        "won_round1": false,
+        "won_round2": false,
+        "reg_wins": 13,
+        "made_playoffs": false,
+        "reg_losses": 19,
+        "won_conf_champ": false,
+        "won_cup": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Buffalo Bills",
+      "stats": {
+        "wins": 11,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Miami Dolphins",
+      "stats": {
+        "wins": 1,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "New England Patriots",
+      "stats": {
+        "wins": 7,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "New York Jets",
+      "stats": {
+        "wins": 4,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Baltimore Ravens",
+      "stats": {
+        "wins": 4,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Cincinnati Bengals",
+      "stats": {
+        "wins": 9,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Cleveland Browns",
+      "stats": {
+        "wins": 8,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Pittsburgh Steelers",
+      "stats": {
+        "wins": 8,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Houston Texans",
+      "stats": {
+        "wins": 5,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Indianapolis Colts",
+      "stats": {
+        "wins": 4,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Jacksonville Jaguars",
+      "stats": {
+        "wins": 9,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Tennessee Titans",
+      "stats": {
+        "wins": 2,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Denver Broncos",
+      "stats": {
+        "wins": 10,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Kansas City Chiefs",
+      "stats": {
+        "wins": 9,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Las Vegas Raiders",
+      "stats": {
+        "wins": 5,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Los Angeles Chargers",
+      "stats": {
+        "wins": 2,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Dallas Cowboys",
+      "stats": {
+        "wins": 5,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "New York Giants",
+      "stats": {
+        "wins": 7,
+        "ties": 1,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Philadelphia Eagles",
+      "stats": {
+        "wins": 4,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Washington Commanders",
+      "stats": {
+        "wins": 6,
+        "ties": 1,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Chicago Bears",
+      "stats": {
+        "wins": 11,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Detroit Lions",
+      "stats": {
+        "wins": 10,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Green Bay Packers",
+      "stats": {
+        "wins": 7,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Minnesota Vikings",
+      "stats": {
+        "wins": 10,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Atlanta Falcons",
+      "stats": {
+        "wins": 3,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Carolina Panthers",
+      "stats": {
+        "wins": 7,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "New Orleans Saints",
+      "stats": {
+        "wins": 3,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Tampa Bay Buccaneers",
+      "stats": {
+        "wins": 5,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Arizona Cardinals",
+      "stats": {
+        "wins": 4,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Los Angeles Rams",
+      "stats": {
+        "wins": 7,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "San Francisco 49ers",
+      "stats": {
+        "wins": 12,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
+      }
+    },
+    {
+      "league": "NFL",
+      "team": "Seattle Seahawks",
+      "stats": {
+        "wins": 8,
+        "ties": 0,
+        "won_round1_or_bye": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_sb": false
       }
     },
     {
       "league": "NBA",
       "team": "Boston Celtics",
       "stats": {
-        "losses": 8,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
         "wins": 17,
-        "won_conf_champ": false
+        "losses": 8,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
       "league": "NBA",
       "team": "Brooklyn Nets",
       "stats": {
+        "wins": 8,
         "losses": 16,
-        "won_round2": false,
         "made_playoffs": false,
-        "won_nba_champ": false,
         "won_round1": false,
-        "wins": 8,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Charlotte Hornets",
-      "stats": {
-        "losses": 17,
         "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 6,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Chicago Bulls",
-      "stats": {
-        "losses": 14,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Cleveland Cavaliers",
-      "stats": {
-        "losses": 15,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Dallas Mavericks",
-      "stats": {
-        "losses": 10,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 13,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Denver Nuggets",
-      "stats": {
-        "losses": 10,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 13,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Detroit Pistons",
-      "stats": {
-        "losses": 9,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 15,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Golden State Warriors",
-      "stats": {
-        "losses": 10,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 14,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Houston Rockets",
-      "stats": {
-        "losses": 7,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 19,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Indiana Pacers",
-      "stats": {
-        "losses": 15,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Los Angeles Clippers",
-      "stats": {
-        "losses": 19,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 5,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Los Angeles Lakers",
-      "stats": {
-        "losses": 6,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 19,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Memphis Grizzlies",
-      "stats": {
-        "losses": 9,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 17,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Miami Heat",
-      "stats": {
-        "losses": 8,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 16,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Milwaukee Bucks",
-      "stats": {
-        "losses": 21,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 5,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Minnesota Timberwolves",
-      "stats": {
-        "losses": 7,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 20,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "New Orleans Pelicans",
-      "stats": {
-        "losses": 19,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 8,
-        "won_conf_champ": false
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
       "league": "NBA",
       "team": "New York Knicks",
       "stats": {
+        "wins": 14,
         "losses": 12,
-        "won_round2": false,
         "made_playoffs": false,
-        "won_nba_champ": false,
         "won_round1": false,
-        "wins": 13,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Oklahoma City Thunder",
-      "stats": {
-        "losses": 12,
         "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 13,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Orlando Magic",
-      "stats": {
-        "losses": 11,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 12,
-        "won_conf_champ": false
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
       "league": "NBA",
       "team": "Philadelphia 76ers",
       "stats": {
-        "losses": 8,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
         "wins": 18,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Phoenix Suns",
-      "stats": {
-        "losses": 14,
-        "won_round2": false,
+        "losses": 8,
         "made_playoffs": false,
-        "won_nba_champ": false,
         "won_round1": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Portland Trail Blazers",
-      "stats": {
-        "losses": 11,
         "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 15,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "Sacramento Kings",
-      "stats": {
-        "losses": 21,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 3,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NBA",
-      "team": "San Antonio Spurs",
-      "stats": {
-        "losses": 5,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
-        "wins": 22,
-        "won_conf_champ": false
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
       "league": "NBA",
       "team": "Toronto Raptors",
       "stats": {
-        "losses": 14,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
         "wins": 10,
-        "won_conf_champ": false
+        "losses": 14,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
       "league": "NBA",
-      "team": "Utah Jazz",
+      "team": "Chicago Bulls",
       "stats": {
-        "losses": 19,
-        "won_round2": false,
+        "wins": 10,
+        "losses": 14,
         "made_playoffs": false,
-        "won_nba_champ": false,
         "won_round1": false,
-        "wins": 7,
-        "won_conf_champ": false
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Cleveland Cavaliers",
+      "stats": {
+        "wins": 10,
+        "losses": 15,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Detroit Pistons",
+      "stats": {
+        "wins": 15,
+        "losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Indiana Pacers",
+      "stats": {
+        "wins": 10,
+        "losses": 15,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Milwaukee Bucks",
+      "stats": {
+        "wins": 5,
+        "losses": 21,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Atlanta Hawks",
+      "stats": {
+        "wins": 15,
+        "losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Charlotte Hornets",
+      "stats": {
+        "wins": 6,
+        "losses": 17,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Miami Heat",
+      "stats": {
+        "wins": 16,
+        "losses": 8,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Orlando Magic",
+      "stats": {
+        "wins": 12,
+        "losses": 11,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
       "league": "NBA",
       "team": "Washington Wizards",
       "stats": {
-        "losses": 16,
-        "won_round2": false,
-        "made_playoffs": false,
-        "won_nba_champ": false,
-        "won_round1": false,
         "wins": 9,
-        "won_conf_champ": false
+        "losses": 16,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Denver Nuggets",
+      "stats": {
+        "wins": 13,
+        "losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Minnesota Timberwolves",
+      "stats": {
+        "wins": 20,
+        "losses": 7,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Oklahoma City Thunder",
+      "stats": {
+        "wins": 13,
+        "losses": 12,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Portland Trail Blazers",
+      "stats": {
+        "wins": 15,
+        "losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Utah Jazz",
+      "stats": {
+        "wins": 7,
+        "losses": 19,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Golden State Warriors",
+      "stats": {
+        "wins": 14,
+        "losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Los Angeles Clippers",
+      "stats": {
+        "wins": 5,
+        "losses": 19,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Los Angeles Lakers",
+      "stats": {
+        "wins": 19,
+        "losses": 6,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Phoenix Suns",
+      "stats": {
+        "wins": 12,
+        "losses": 14,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Sacramento Kings",
+      "stats": {
+        "wins": 3,
+        "losses": 21,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Dallas Mavericks",
+      "stats": {
+        "wins": 13,
+        "losses": 10,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Houston Rockets",
+      "stats": {
+        "wins": 19,
+        "losses": 7,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "Memphis Grizzlies",
+      "stats": {
+        "wins": 17,
+        "losses": 9,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "New Orleans Pelicans",
+      "stats": {
+        "wins": 8,
+        "losses": 18,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
+      }
+    },
+    {
+      "league": "NBA",
+      "team": "San Antonio Spurs",
+      "stats": {
+        "wins": 22,
+        "losses": 5,
+        "made_playoffs": false,
+        "won_round1": false,
+        "won_round2": false,
+        "won_conf_champ": false,
+        "won_nba_champ": false
       }
     },
     {
@@ -988,7 +1660,7 @@
         "championship_win": false,
         "playoff_wins": 0,
         "playoff_bye": false,
-        "wins": 6,
+        "wins": 7,
         "reg_season_losses": 6
       }
     },
@@ -1560,7 +2232,7 @@
         "championship_win": false,
         "playoff_wins": 0,
         "playoff_bye": false,
-        "wins": 8,
+        "wins": 9,
         "reg_season_losses": 6
       }
     },
@@ -2054,7 +2726,7 @@
         "championship_win": false,
         "playoff_wins": 0,
         "playoff_bye": false,
-        "wins": 7,
+        "wins": 8,
         "reg_season_losses": 5
       }
     },
@@ -2342,6 +3014,862 @@
         "playoff_bye": false,
         "wins": 7,
         "reg_season_losses": 5
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Arsenal",
+      "stats": {
+        "standings_points": 34,
+        "goal_differential": 13
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Aston Villa",
+      "stats": {
+        "standings_points": 22,
+        "goal_differential": 4
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Bournemouth",
+      "stats": {
+        "standings_points": 22,
+        "goal_differential": 0
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Brentford",
+      "stats": {
+        "standings_points": 25,
+        "goal_differential": 15
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Brighton & Hove Albion",
+      "stats": {
+        "standings_points": 27,
+        "goal_differential": 17
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Chelsea",
+      "stats": {
+        "standings_points": 23,
+        "goal_differential": 3
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Coventry City",
+      "stats": {
+        "standings_points": 15,
+        "goal_differential": -17
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Crystal Palace",
+      "stats": {
+        "standings_points": 11,
+        "goal_differential": -16
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Everton",
+      "stats": {
+        "standings_points": 18,
+        "goal_differential": -4
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Fulham",
+      "stats": {
+        "standings_points": 13,
+        "goal_differential": -5
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Hull City",
+      "stats": {
+        "standings_points": 24,
+        "goal_differential": 7
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Ipswich Town",
+      "stats": {
+        "standings_points": 12,
+        "goal_differential": -13
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Leeds United",
+      "stats": {
+        "standings_points": 24,
+        "goal_differential": 7
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Liverpool",
+      "stats": {
+        "standings_points": 26,
+        "goal_differential": 6
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Manchester City",
+      "stats": {
+        "standings_points": 28,
+        "goal_differential": 10
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Manchester United",
+      "stats": {
+        "standings_points": 11,
+        "goal_differential": -13
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Newcastle United",
+      "stats": {
+        "standings_points": 22,
+        "goal_differential": 1
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Nottingham Forest",
+      "stats": {
+        "standings_points": 15,
+        "goal_differential": -5
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Sunderland",
+      "stats": {
+        "standings_points": 13,
+        "goal_differential": -11
+      }
+    },
+    {
+      "league": "EPL",
+      "team": "Tottenham Hotspur",
+      "stats": {
+        "standings_points": 20,
+        "goal_differential": 1
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Paris Saint-Germain",
+      "stats": {
+        "points": 14,
+        "goal_differential": 15,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Bayern Munich",
+      "stats": {
+        "points": 8,
+        "goal_differential": 4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Real Madrid",
+      "stats": {
+        "points": 18,
+        "goal_differential": 12,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Liverpool",
+      "stats": {
+        "points": 12,
+        "goal_differential": 6,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Inter Milan",
+      "stats": {
+        "points": 9,
+        "goal_differential": 3,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Manchester City",
+      "stats": {
+        "points": 10,
+        "goal_differential": 4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Arsenal",
+      "stats": {
+        "points": 11,
+        "goal_differential": 3,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Barcelona",
+      "stats": {
+        "points": 15,
+        "goal_differential": 12,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Atlético Madrid",
+      "stats": {
+        "points": 8,
+        "goal_differential": 1,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Borussia Dortmund",
+      "stats": {
+        "points": 13,
+        "goal_differential": 3,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Roma",
+      "stats": {
+        "points": 6,
+        "goal_differential": 2,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Sporting CP",
+      "stats": {
+        "points": 11,
+        "goal_differential": 4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Aston Villa",
+      "stats": {
+        "points": 10,
+        "goal_differential": 5,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Porto",
+      "stats": {
+        "points": 9,
+        "goal_differential": 1,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Manchester United",
+      "stats": {
+        "points": 8,
+        "goal_differential": 0,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Club Brugge",
+      "stats": {
+        "points": 9,
+        "goal_differential": 0,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Real Betis",
+      "stats": {
+        "points": 13,
+        "goal_differential": 4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "PSV",
+      "stats": {
+        "points": 5,
+        "goal_differential": -5,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Feyenoord",
+      "stats": {
+        "points": 3,
+        "goal_differential": -9,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Lille",
+      "stats": {
+        "points": 7,
+        "goal_differential": -4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Bodø/Glimt",
+      "stats": {
+        "points": 7,
+        "goal_differential": -8,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Napoli",
+      "stats": {
+        "points": 7,
+        "goal_differential": -4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "RB Leipzig",
+      "stats": {
+        "points": 7,
+        "goal_differential": -4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Villarreal",
+      "stats": {
+        "points": 9,
+        "goal_differential": -3,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Shakhtar Donetsk",
+      "stats": {
+        "points": 7,
+        "goal_differential": 2,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Galatasaray",
+      "stats": {
+        "points": 10,
+        "goal_differential": 0,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Fenerbahçe",
+      "stats": {
+        "points": 9,
+        "goal_differential": -4,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Slavia Prague",
+      "stats": {
+        "points": 4,
+        "goal_differential": -3,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Slovan Bratislava",
+      "stats": {
+        "points": 0,
+        "goal_differential": -21,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "VfB Stuttgart",
+      "stats": {
+        "points": 7,
+        "goal_differential": 0,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "LASK",
+      "stats": {
+        "points": 7,
+        "goal_differential": 0,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Como",
+      "stats": {
+        "points": 13,
+        "goal_differential": 14,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Lens",
+      "stats": {
+        "points": 6,
+        "goal_differential": -10,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Sabah FK",
+      "stats": {
+        "points": 3,
+        "goal_differential": -11,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "Viking",
+      "stats": {
+        "points": 7,
+        "goal_differential": -2,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "UCL",
+      "team": "AEK Athens",
+      "stats": {
+        "points": 4,
+        "goal_differential": -7,
+        "made_final_24": false,
+        "made_final_16": false,
+        "made_final_8": false,
+        "made_final_4": false,
+        "made_final_2": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Leinster",
+      "stats": {
+        "table_points": 23,
+        "points_difference": 106,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Munster",
+      "stats": {
+        "table_points": 15,
+        "points_difference": 1,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Connacht",
+      "stats": {
+        "table_points": 15,
+        "points_difference": -42,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Ulster",
+      "stats": {
+        "table_points": 14,
+        "points_difference": -29,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Cardiff",
+      "stats": {
+        "table_points": 14,
+        "points_difference": -4,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Ospreys",
+      "stats": {
+        "table_points": 11,
+        "points_difference": -73,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Scarlets",
+      "stats": {
+        "table_points": 10,
+        "points_difference": -67,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Dragons",
+      "stats": {
+        "table_points": 15,
+        "points_difference": 4,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Bulls",
+      "stats": {
+        "table_points": 22,
+        "points_difference": 99,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Lions",
+      "stats": {
+        "table_points": 14,
+        "points_difference": -46,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Sharks",
+      "stats": {
+        "table_points": 24,
+        "points_difference": 47,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Stormers",
+      "stats": {
+        "table_points": 22,
+        "points_difference": 51,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Edinburgh",
+      "stats": {
+        "table_points": 24,
+        "points_difference": 33,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Glasgow Warriors",
+      "stats": {
+        "table_points": 25,
+        "points_difference": 36,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Benetton",
+      "stats": {
+        "table_points": 13,
+        "points_difference": 11,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
+      }
+    },
+    {
+      "league": "URC",
+      "team": "Zebre Parma",
+      "stats": {
+        "table_points": 2,
+        "points_difference": -127,
+        "made_playoffs": false,
+        "won_quarterfinal": false,
+        "won_semifinal": false,
+        "won_final": false
       }
     },
     {
@@ -3938,1534 +5466,6 @@
         "seed_2": false,
         "won_championship": false,
         "wins": 11
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Arizona Cardinals",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 4,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Atlanta Falcons",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 3,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Baltimore Ravens",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 4,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Buffalo Bills",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 11,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Carolina Panthers",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 7,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Chicago Bears",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 11,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Cincinnati Bengals",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 9,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Cleveland Browns",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 8,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Dallas Cowboys",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 5,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Denver Broncos",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Detroit Lions",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Green Bay Packers",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 7,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Houston Texans",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 5,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Indianapolis Colts",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 4,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Jacksonville Jaguars",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 9,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Kansas City Chiefs",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 9,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Las Vegas Raiders",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 5,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Los Angeles Chargers",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 2,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Los Angeles Rams",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 7,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Miami Dolphins",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 1,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Minnesota Vikings",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 10,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "New England Patriots",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 7,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "New Orleans Saints",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 3,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "New York Giants",
-      "stats": {
-        "ties": 1,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 7,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "New York Jets",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 4,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Philadelphia Eagles",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 4,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Pittsburgh Steelers",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 8,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "San Francisco 49ers",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 12,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Seattle Seahawks",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 8,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Tampa Bay Buccaneers",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 5,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Tennessee Titans",
-      "stats": {
-        "ties": 0,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 2,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NFL",
-      "team": "Washington Commanders",
-      "stats": {
-        "ties": 1,
-        "won_sb": false,
-        "won_round2": false,
-        "won_round1_or_bye": false,
-        "wins": 6,
-        "won_conf_champ": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Anaheim Ducks",
-      "stats": {
-        "ot_so_wins": 2,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 14,
-        "made_playoffs": false,
-        "reg_losses": 19,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Boston Bruins",
-      "stats": {
-        "ot_so_wins": 4,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 14,
-        "made_playoffs": false,
-        "reg_losses": 14,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Buffalo Sabres",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 11,
-        "made_playoffs": false,
-        "reg_losses": 18,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Calgary Flames",
-      "stats": {
-        "ot_so_wins": 1,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 13,
-        "made_playoffs": false,
-        "reg_losses": 20,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Carolina Hurricanes",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 22,
-        "made_playoffs": false,
-        "reg_losses": 7,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Chicago Blackhawks",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 9,
-        "made_playoffs": false,
-        "reg_losses": 22,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Colorado Avalanche",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 17,
-        "made_playoffs": false,
-        "reg_losses": 13,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Columbus Blue Jackets",
-      "stats": {
-        "ot_so_wins": 6,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 8,
-        "made_playoffs": false,
-        "reg_losses": 17,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Dallas Stars",
-      "stats": {
-        "ot_so_wins": 6,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 14,
-        "made_playoffs": false,
-        "reg_losses": 11,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Detroit Red Wings",
-      "stats": {
-        "ot_so_wins": 2,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 8,
-        "made_playoffs": false,
-        "reg_losses": 22,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Edmonton Oilers",
-      "stats": {
-        "ot_so_wins": 6,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 18,
-        "made_playoffs": false,
-        "reg_losses": 12,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Florida Panthers",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 17,
-        "made_playoffs": false,
-        "reg_losses": 13,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Los Angeles Kings",
-      "stats": {
-        "ot_so_wins": 4,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 9,
-        "made_playoffs": false,
-        "reg_losses": 17,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Minnesota Wild",
-      "stats": {
-        "ot_so_wins": 2,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 20,
-        "made_playoffs": false,
-        "reg_losses": 13,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Montreal Canadiens",
-      "stats": {
-        "ot_so_wins": 5,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 11,
-        "made_playoffs": false,
-        "reg_losses": 18,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Nashville Predators",
-      "stats": {
-        "ot_so_wins": 4,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 13,
-        "made_playoffs": false,
-        "reg_losses": 16,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "New Jersey Devils",
-      "stats": {
-        "ot_so_wins": 6,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 19,
-        "made_playoffs": false,
-        "reg_losses": 8,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "New York Islanders",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 11,
-        "made_playoffs": false,
-        "reg_losses": 18,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "New York Rangers",
-      "stats": {
-        "ot_so_wins": 1,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 16,
-        "made_playoffs": false,
-        "reg_losses": 16,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Ottawa Senators",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 19,
-        "made_playoffs": false,
-        "reg_losses": 13,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Philadelphia Flyers",
-      "stats": {
-        "ot_so_wins": 1,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 10,
-        "made_playoffs": false,
-        "reg_losses": 23,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Pittsburgh Penguins",
-      "stats": {
-        "ot_so_wins": 7,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 6,
-        "made_playoffs": false,
-        "reg_losses": 20,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "San Jose Sharks",
-      "stats": {
-        "ot_so_wins": 8,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 8,
-        "made_playoffs": false,
-        "reg_losses": 21,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Seattle Kraken",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 11,
-        "made_playoffs": false,
-        "reg_losses": 17,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "St. Louis Blues",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 14,
-        "made_playoffs": false,
-        "reg_losses": 17,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Tampa Bay Lightning",
-      "stats": {
-        "ot_so_wins": 2,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 16,
-        "made_playoffs": false,
-        "reg_losses": 14,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Toronto Maple Leafs",
-      "stats": {
-        "ot_so_wins": 2,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 10,
-        "made_playoffs": false,
-        "reg_losses": 22,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Utah Mammoth",
-      "stats": {
-        "ot_so_wins": 6,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 13,
-        "made_playoffs": false,
-        "reg_losses": 16,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Vancouver Canucks",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 4,
-        "made_playoffs": false,
-        "reg_losses": 29,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Vegas Golden Knights",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 16,
-        "made_playoffs": false,
-        "reg_losses": 15,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Washington Capitals",
-      "stats": {
-        "ot_so_wins": 2,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 15,
-        "made_playoffs": false,
-        "reg_losses": 13,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "NHL",
-      "team": "Winnipeg Jets",
-      "stats": {
-        "ot_so_wins": 3,
-        "won_round1": false,
-        "won_round2": false,
-        "reg_wins": 13,
-        "made_playoffs": false,
-        "reg_losses": 19,
-        "won_conf_champ": false,
-        "won_cup": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "AEK Athens",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -7,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 4,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Arsenal",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 3,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 11,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Aston Villa",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 5,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 10,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Atl\u00e9tico Madrid",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 1,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 8,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Barcelona",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 12,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 15,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Bayern Munich",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 8,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Bod\u00f8/Glimt",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -8,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Borussia Dortmund",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 3,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 13,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Club Brugge",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 0,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 9,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Como",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 14,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 13,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Fenerbah\u00e7e",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 9,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Feyenoord",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -9,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 3,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Galatasaray",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 0,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 10,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Inter Milan",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 3,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 9,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "LASK",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 0,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Lens",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -10,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 6,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Lille",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Liverpool",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 6,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 12,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Manchester City",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 10,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Manchester United",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 0,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 8,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Napoli",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "PSV",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -5,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 5,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Paris Saint-Germain",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 15,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 14,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Porto",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 1,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 9,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "RB Leipzig",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Real Betis",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 13,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Real Madrid",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 12,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 18,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Roma",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 2,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 6,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Sabah FK",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -11,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 3,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Shakhtar Donetsk",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 2,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Slavia Prague",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -3,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 4,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Slovan Bratislava",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -21,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 0,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Sporting CP",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 4,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 11,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "VfB Stuttgart",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": 0,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Viking",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -2,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 7,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "UCL",
-      "team": "Villarreal",
-      "stats": {
-        "made_final_2": false,
-        "made_final_16": false,
-        "won_final": false,
-        "goal_differential": -3,
-        "made_final_4": false,
-        "made_final_24": false,
-        "points": 9,
-        "made_final_8": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Benetton",
-      "stats": {
-        "points_difference": 11,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 13,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Bulls",
-      "stats": {
-        "points_difference": 99,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 22,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Cardiff",
-      "stats": {
-        "points_difference": -4,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 14,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Connacht",
-      "stats": {
-        "points_difference": -42,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 15,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Dragons",
-      "stats": {
-        "points_difference": 4,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 15,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Edinburgh",
-      "stats": {
-        "points_difference": 33,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 24,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Glasgow Warriors",
-      "stats": {
-        "points_difference": 36,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 25,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Leinster",
-      "stats": {
-        "points_difference": 106,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 23,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Lions",
-      "stats": {
-        "points_difference": -46,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 14,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Munster",
-      "stats": {
-        "points_difference": 1,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 15,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Ospreys",
-      "stats": {
-        "points_difference": -73,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 11,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Scarlets",
-      "stats": {
-        "points_difference": -67,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 10,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Sharks",
-      "stats": {
-        "points_difference": 47,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 24,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Stormers",
-      "stats": {
-        "points_difference": 51,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 22,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Ulster",
-      "stats": {
-        "points_difference": -29,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 14,
-        "made_playoffs": false,
-        "won_quarterfinal": false
-      }
-    },
-    {
-      "league": "URC",
-      "team": "Zebre Parma",
-      "stats": {
-        "points_difference": -127,
-        "won_semifinal": false,
-        "won_final": false,
-        "table_points": 2,
-        "made_playoffs": false,
-        "won_quarterfinal": false
       }
     }
   ]

@@ -1,125 +1,60 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
     {
-      "league": "NBA",
-      "home_team": "Boston Celtics",
-      "away_team": "Washington Wizards",
-      "venue": "TD Garden",
-      "time_label": "7:00 PM ET"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Charlotte Hornets",
-      "away_team": "Los Angeles Clippers",
-      "venue": "Spectrum Center",
-      "time_label": "7:00 PM ET"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Detroit Pistons",
-      "away_team": "Phoenix Suns",
-      "venue": "Little Caesars Arena",
-      "time_label": "7:00 PM ET"
+      "league": "NFL",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "San Francisco 49ers",
+      "venue": "SoFi Stadium",
+      "time_label": "8:15 PM ET"
     },
     {
       "league": "NBA",
       "home_team": "Indiana Pacers",
-      "away_team": "Golden State Warriors",
-      "venue": "Gainbridge Fieldhouse"
+      "away_team": "Portland Trail Blazers",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Orlando Magic",
-      "away_team": "Cleveland Cavaliers",
-      "venue": "Kia Center"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Brooklyn Nets",
+      "home_team": "Philadelphia 76ers",
       "away_team": "Dallas Mavericks",
-      "venue": "Barclays Center",
-      "time_label": "7:30 PM ET"
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Toronto Raptors",
-      "away_team": "San Antonio Spurs",
-      "venue": "Scotiabank Arena",
-      "time_label": "7:30 PM ET"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Chicago Bulls",
-      "away_team": "Utah Jazz",
-      "venue": "United Center"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Miami Heat",
-      "venue": "FedExForum",
-      "time_label": "8:00 PM ET"
-    },
-    {
-      "league": "NBA",
-      "home_team": "New Orleans Pelicans",
+      "home_team": "Phoenix Suns",
       "away_team": "New York Knicks",
-      "venue": "Smoothie King Center",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Washington Capitals",
+      "away_team": "Detroit Red Wings",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Pittsburgh Penguins",
+      "away_team": "Los Angeles Kings",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Boston Bruins",
+      "away_team": "St. Louis Blues",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Edmonton Oilers",
+      "away_team": "Dallas Stars",
       "time_label": "8:00 PM ET"
     },
     {
-      "league": "NBA",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Sacramento Kings",
-      "venue": "Paycom Center"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Houston Rockets",
-      "away_team": "Milwaukee Bucks",
-      "venue": "Toyota Center"
-    },
-    {
-      "league": "NBA",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Los Angeles Lakers",
-      "venue": "Target Center"
-    },
-    {
       "league": "NHL",
-      "home_team": "Philadelphia Flyers",
-      "away_team": "New York Rangers",
-      "venue": "Wells Fargo Center",
-      "time_label": "7:30 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Colorado Avalanche",
-      "away_team": "New York Islanders",
-      "venue": "Ball Arena",
+      "home_team": "Utah Mammoth",
+      "away_team": "Carolina Hurricanes",
       "time_label": "9:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Anaheim Ducks",
-      "away_team": "Vancouver Canucks",
-      "venue": "Honda Center",
-      "time_label": "9:00 PM ET"
-    },
-    {
-      "league": "NHL",
-      "home_team": "Vegas Golden Knights",
-      "away_team": "San Jose Sharks",
-      "venue": "T-Mobile Arena",
-      "time_label": "10:00 PM ET"
-    },
-    {
-      "league": "NCAAF",
-      "home_team": "Fresno State Bulldogs",
-      "away_team": "South Alabama Jaguars",
-      "venue": "Hiram Bithorn Stadium",
-      "time_label": "7:30 PM ET (San Juan Bowl)"
     }
   ]
 }
