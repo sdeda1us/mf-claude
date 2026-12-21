@@ -1,68 +1,43 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-20",
   "results": [
-    {
-      "league": "NCAAF",
-      "home_team": "BYU Cougars",
-      "away_team": "Indiana Hoosiers",
-      "home_score": 31,
-      "away_score": 21
-    },
-    {
-      "league": "NHL",
-      "home_team": "Ottawa Senators",
-      "away_team": "Chicago Blackhawks",
-      "home_score": 1,
-      "away_score": 5
-    },
-    {
-      "league": "NHL",
-      "home_team": "New York Rangers",
-      "away_team": "Nashville Predators",
-      "home_score": 1,
-      "away_score": 5
-    },
-    {
-      "league": "NHL",
-      "home_team": "Philadelphia Flyers",
-      "away_team": "Detroit Red Wings",
-      "home_score": 5,
-      "away_score": 2
-    },
-    {
-      "league": "NHL",
-      "home_team": "Pittsburgh Penguins",
-      "away_team": "Seattle Kraken",
-      "home_score": 5,
-      "away_score": 4
-    },
-    {
-      "league": "NHL",
-      "home_team": "Buffalo Sabres",
-      "away_team": "Montreal Canadiens",
-      "home_score": 4,
-      "away_score": 3
-    },
-    {
-      "league": "NHL",
-      "home_team": "Minnesota Wild",
-      "away_team": "Anaheim Ducks",
-      "home_score": 3,
-      "away_score": 2
-    },
-    {
-      "league": "NHL",
-      "home_team": "Colorado Avalanche",
-      "away_team": "Carolina Hurricanes",
-      "home_score": 3,
-      "away_score": 4
-    },
-    {
-      "league": "NHL",
-      "home_team": "Vegas Golden Knights",
-      "away_team": "New York Islanders",
-      "home_score": 2,
-      "away_score": 3
-    }
+    {"league": "NFL", "home_team": "Green Bay Packers", "away_team": "Miami Dolphins", "home_score": 28, "away_score": 7},
+    {"league": "NFL", "home_team": "Carolina Panthers", "away_team": "Cincinnati Bengals", "home_score": 45, "away_score": 20},
+    {"league": "NFL", "home_team": "Houston Texans", "away_team": "Jacksonville Jaguars", "home_score": 10, "away_score": 16},
+    {"league": "NFL", "home_team": "New York Giants", "away_team": "Cleveland Browns", "home_score": 21, "away_score": 13},
+    {"league": "NFL", "home_team": "Pittsburgh Steelers", "away_team": "Baltimore Ravens", "home_score": 13, "away_score": 13},
+    {"league": "NFL", "home_team": "Tennessee Titans", "away_team": "Indianapolis Colts", "home_score": 20, "away_score": 14},
+    {"league": "NFL", "home_team": "Washington Commanders", "away_team": "Atlanta Falcons", "home_score": 21, "away_score": 22},
+    {"league": "NFL", "home_team": "Tampa Bay Buccaneers", "away_team": "New Orleans Saints", "home_score": 20, "away_score": 32},
+    {"league": "NFL", "home_team": "Arizona Cardinals", "away_team": "New York Jets", "home_score": 14, "away_score": 35},
+    {"league": "NFL", "home_team": "Los Angeles Rams", "away_team": "Dallas Cowboys", "home_score": 30, "away_score": 23},
+    {"league": "NFL", "home_team": "Las Vegas Raiders", "away_team": "Denver Broncos", "home_score": 30, "away_score": 31},
+    {"league": "NFL", "home_team": "Minnesota Vikings", "away_team": "Detroit Lions", "home_score": 24, "away_score": 27},
+
+    {"league": "NBA", "home_team": "Brooklyn Nets", "away_team": "Washington Wizards", "home_score": 105, "away_score": 102},
+    {"league": "NBA", "home_team": "Toronto Raptors", "away_team": "Houston Rockets", "home_score": 108, "away_score": 106},
+    {"league": "NBA", "home_team": "Memphis Grizzlies", "away_team": "Phoenix Suns", "home_score": 96, "away_score": 105},
+    {"league": "NBA", "home_team": "Cleveland Cavaliers", "away_team": "Utah Jazz", "home_score": 119, "away_score": 115},
+    {"league": "NBA", "home_team": "Miami Heat", "away_team": "Sacramento Kings", "home_score": 119, "away_score": 107},
+    {"league": "NBA", "home_team": "Atlanta Hawks", "away_team": "Oklahoma City Thunder", "home_score": 110, "away_score": 120},
+    {"league": "NBA", "home_team": "New Orleans Pelicans", "away_team": "San Antonio Spurs", "home_score": 96, "away_score": 109},
+    {"league": "NBA", "home_team": "Boston Celtics", "away_team": "Detroit Pistons", "home_score": 118, "away_score": 115},
+    {"league": "NBA", "home_team": "Milwaukee Bucks", "away_team": "Golden State Warriors", "home_score": 101, "away_score": 116},
+    {"league": "NBA", "home_team": "Los Angeles Clippers", "away_team": "Indiana Pacers", "home_score": 124, "away_score": 132},
+
+    {"league": "NHL", "home_team": "Ottawa Senators", "away_team": "Chicago Blackhawks", "home_score": 5, "away_score": 2},
+    {"league": "NHL", "home_team": "Boston Bruins", "away_team": "Philadelphia Flyers", "home_score": 1, "away_score": 4},
+    {"league": "NHL", "home_team": "Detroit Red Wings", "away_team": "Tampa Bay Lightning", "home_score": 4, "away_score": 1},
+    {"league": "NHL", "home_team": "Winnipeg Jets", "away_team": "Dallas Stars", "home_score": 3, "away_score": 5},
+    {"league": "NHL", "home_team": "Buffalo Sabres", "away_team": "Los Angeles Kings", "home_score": 5, "away_score": 2},
+    {"league": "NHL", "home_team": "New Jersey Devils", "away_team": "Nashville Predators", "home_score": 2, "away_score": 3},
+    {"league": "NHL", "home_team": "New York Islanders", "away_team": "New York Rangers", "home_score": 4, "away_score": 3},
+    {"league": "NHL", "home_team": "Edmonton Oilers", "away_team": "Anaheim Ducks", "home_score": 3, "away_score": 2},
+    {"league": "NHL", "home_team": "Colorado Avalanche", "away_team": "Seattle Kraken", "home_score": 5, "away_score": 4},
+
+    {"league": "EPL", "home_team": "Sunderland", "away_team": "Crystal Palace", "home_score": 2, "away_score": 2},
+    {"league": "EPL", "home_team": "Nottingham Forest", "away_team": "Everton", "home_score": 2, "away_score": 1},
+    {"league": "EPL", "home_team": "Brighton & Hove Albion", "away_team": "Ipswich Town", "home_score": 4, "away_score": 0},
+    {"league": "EPL", "home_team": "Arsenal", "away_team": "Manchester United", "home_score": 3, "away_score": 2}
   ]
 }
