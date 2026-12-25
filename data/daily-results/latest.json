@@ -1,6 +1,19 @@
-{"date": "2026-12-23", "results": [
-    {"league": "NCAAF", "home_team": "Jacksonville State Gamecocks", "away_team": "Louisiana Ragin' Cajuns", "home_score": 25, "away_score": 31},
-    {"league": "NCAAF", "home_team": "Air Force Falcons", "away_team": "UTSA Roadrunners", "home_score": 31, "away_score": 7},
-    {"league": "NCAAF", "home_team": "Oregon State Beavers", "away_team": "Stanford Cardinal", "home_score": 35, "away_score": 50},
-    {"league": "NCAAF", "home_team": "New Mexico Lobos", "away_team": "Liberty Flames", "home_score": 20, "away_score": 34}
-]}
+{
+  "date": "2026-12-24",
+  "results": [
+    {
+      "league": "NFL",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "home_score": 13,
+      "away_score": 17
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Wyoming Cowboys",
+      "away_team": "Tulane Green Wave",
+      "home_score": 34,
+      "away_score": 26
+    }
+  ]
+}
