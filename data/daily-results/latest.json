@@ -1,19 +1,13 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "results": [
-    {
-      "league": "NFL",
-      "home_team": "Philadelphia Eagles",
-      "away_team": "Houston Texans",
-      "home_score": 13,
-      "away_score": 17
-    },
-    {
-      "league": "NCAAF",
-      "home_team": "Wyoming Cowboys",
-      "away_team": "Tulane Green Wave",
-      "home_score": 34,
-      "away_score": 26
-    }
+    {"league": "NFL", "home_team": "Chicago Bears", "away_team": "Green Bay Packers", "home_score": 21, "away_score": 19},
+    {"league": "NFL", "home_team": "Denver Broncos", "away_team": "Buffalo Bills", "home_score": 20, "away_score": 24},
+    {"league": "NFL", "home_team": "Seattle Seahawks", "away_team": "Los Angeles Rams", "home_score": 20, "away_score": 13},
+    {"league": "NBA", "home_team": "New York Knicks", "away_team": "San Antonio Spurs", "home_score": 91, "away_score": 93},
+    {"league": "NBA", "home_team": "Boston Celtics", "away_team": "Miami Heat", "home_score": 131, "away_score": 85},
+    {"league": "NBA", "home_team": "Los Angeles Lakers", "away_team": "Philadelphia 76ers", "home_score": 104, "away_score": 126},
+    {"league": "NBA", "home_team": "Minnesota Timberwolves", "away_team": "Oklahoma City Thunder", "home_score": 107, "away_score": 114},
+    {"league": "NBA", "home_team": "Golden State Warriors", "away_team": "Denver Nuggets", "home_score": 108, "away_score": 116}
   ]
 }

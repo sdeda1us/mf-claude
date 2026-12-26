@@ -4,7 +4,7 @@
       "league": "NFL",
       "team": "Buffalo Bills",
       "stats": {
-        "wins": 12,
+        "wins": 13,
         "ties": 0,
         "won_round1_or_bye": false,
         "won_round2": false,
@@ -208,7 +208,7 @@
       "league": "NFL",
       "team": "New York Giants",
       "stats": {
-        "wins": 8,
+        "wins": 7,
         "ties": 1,
         "won_round1_or_bye": false,
         "won_round2": false,
@@ -1594,7 +1594,7 @@
     },
     {
       "league": "UCL",
-      "team": "Fenerbah\u00e7e",
+      "team": "Fenerbahçe",
       "stats": {
         "points": 9,
         "goal_differential": -4,
@@ -1608,7 +1608,7 @@
     },
     {
       "league": "UCL",
-      "team": "Atl\u00e9tico Madrid",
+      "team": "Atlético Madrid",
       "stats": {
         "points": 8,
         "goal_differential": 1,
@@ -1804,7 +1804,7 @@
     },
     {
       "league": "UCL",
-      "team": "Bod\u00f8/Glimt",
+      "team": "Bodø/Glimt",
       "stats": {
         "points": 7,
         "goal_differential": -8,
@@ -2381,7 +2381,7 @@
       "league": "NCAAF",
       "team": "Air Force Falcons",
       "stats": {
-        "wins": 9,
+        "wins": 10,
         "reg_season_losses": 3,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -2420,7 +2420,7 @@
       "league": "NCAAF",
       "team": "Wyoming Cowboys",
       "stats": {
-        "wins": 7,
+        "wins": 8,
         "reg_season_losses": 5,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -3304,7 +3304,7 @@
       "league": "NCAAF",
       "team": "Stanford Cardinal",
       "stats": {
-        "wins": 7,
+        "wins": 8,
         "reg_season_losses": 5,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -3487,7 +3487,7 @@
       "team": "San Diego State Aztecs",
       "stats": {
         "wins": 6,
-        "reg_season_losses": 7,
+        "reg_season_losses": 8,
         "playoff_bid": false,
         "playoff_wins": 0,
         "playoff_bye": false,
@@ -3525,7 +3525,7 @@
       "league": "NCAAF",
       "team": "New Mexico Lobos",
       "stats": {
-        "wins": 11,
+        "wins": 12,
         "reg_season_losses": 2,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -3642,7 +3642,7 @@
       "league": "NCAAF",
       "team": "North Texas Mean Green",
       "stats": {
-        "wins": 8,
+        "wins": 9,
         "reg_season_losses": 5,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -3668,7 +3668,7 @@
       "league": "NCAAF",
       "team": "Tulane Green Wave",
       "stats": {
-        "wins": 9,
+        "wins": 6,
         "reg_season_losses": 5,
         "playoff_bid": false,
         "playoff_wins": 0,
@@ -3876,7 +3876,7 @@
       "league": "NCAAMB",
       "team": "Alabama Crimson Tide",
       "stats": {
-        "wins": 8,
+        "wins": 7,
         "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -3895,7 +3895,7 @@
       "league": "NCAAMB",
       "team": "Arizona Wildcats",
       "stats": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -3914,8 +3914,8 @@
       "league": "NCAAMB",
       "team": "Arkansas Razorbacks",
       "stats": {
-        "wins": 7,
-        "losses": 3,
+        "wins": 8,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3933,8 +3933,8 @@
       "league": "NCAAMB",
       "team": "Auburn Tigers",
       "stats": {
-        "wins": 4,
-        "losses": 3,
+        "wins": 9,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -3971,7 +3971,7 @@
       "league": "NCAAMB",
       "team": "Creighton Bluejays",
       "stats": {
-        "wins": 7,
+        "wins": 10,
         "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -3990,7 +3990,7 @@
       "league": "NCAAMB",
       "team": "Duke Blue Devils",
       "stats": {
-        "wins": 7,
+        "wins": 11,
         "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4009,25 +4009,6 @@
       "league": "NCAAMB",
       "team": "Florida Gators",
       "stats": {
-        "wins": 7,
-        "losses": 1,
-        "reg_season_conf_champ": false,
-        "conf_tourney_champ": false,
-        "ncaa_qualifier": false,
-        "seed_1": false,
-        "seed_2": false,
-        "won_round_of_64": false,
-        "won_round_of_32": false,
-        "won_sweet_16": false,
-        "won_elite_8": false,
-        "won_final_4": false,
-        "won_championship": false
-      }
-    },
-    {
-      "league": "NCAAMB",
-      "team": "Furman Paladins",
-      "stats": {
         "wins": 11,
         "losses": 2,
         "reg_season_conf_champ": false,
@@ -4045,10 +4026,29 @@
     },
     {
       "league": "NCAAMB",
+      "team": "Furman Paladins",
+      "stats": {
+        "wins": 12,
+        "losses": 3,
+        "reg_season_conf_champ": false,
+        "conf_tourney_champ": false,
+        "ncaa_qualifier": false,
+        "seed_1": false,
+        "seed_2": false,
+        "won_round_of_64": false,
+        "won_round_of_32": false,
+        "won_sweet_16": false,
+        "won_elite_8": false,
+        "won_final_4": false,
+        "won_championship": false
+      }
+    },
+    {
+      "league": "NCAAMB",
       "team": "Georgia Bulldogs",
       "stats": {
-        "wins": 7,
-        "losses": 2,
+        "wins": 8,
+        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4067,7 +4067,7 @@
       "team": "Gonzaga Bulldogs",
       "stats": {
         "wins": 7,
-        "losses": 4,
+        "losses": 6,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4085,8 +4085,8 @@
       "league": "NCAAMB",
       "team": "High Point Panthers",
       "stats": {
-        "wins": 12,
-        "losses": 0,
+        "wins": 13,
+        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4123,7 +4123,7 @@
       "league": "NCAAMB",
       "team": "Illinois Fighting Illini",
       "stats": {
-        "wins": 7,
+        "wins": 11,
         "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4142,7 +4142,7 @@
       "league": "NCAAMB",
       "team": "Indiana Hoosiers",
       "stats": {
-        "wins": 12,
+        "wins": 13,
         "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4161,7 +4161,7 @@
       "league": "NCAAMB",
       "team": "Iowa State Cyclones",
       "stats": {
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4180,8 +4180,8 @@
       "league": "NCAAMB",
       "team": "Kansas Jayhawks",
       "stats": {
-        "wins": 6,
-        "losses": 1,
+        "wins": 11,
+        "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4218,7 +4218,7 @@
       "league": "NCAAMB",
       "team": "Louisville Cardinals",
       "stats": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4237,7 +4237,7 @@
       "league": "NCAAMB",
       "team": "Marquette Golden Eagles",
       "stats": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4256,7 +4256,7 @@
       "league": "NCAAMB",
       "team": "Miami (FL) Hurricanes",
       "stats": {
-        "wins": 10,
+        "wins": 11,
         "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4275,7 +4275,7 @@
       "league": "NCAAMB",
       "team": "Michigan State Spartans",
       "stats": {
-        "wins": 11,
+        "wins": 12,
         "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4314,7 +4314,7 @@
       "team": "Missouri Tigers",
       "stats": {
         "wins": 7,
-        "losses": 2,
+        "losses": 5,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4389,8 +4389,8 @@
       "league": "NCAAMB",
       "team": "Providence Friars",
       "stats": {
-        "wins": 6,
-        "losses": 4,
+        "wins": 8,
+        "losses": 5,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4408,7 +4408,7 @@
       "league": "NCAAMB",
       "team": "Purdue Boilermakers",
       "stats": {
-        "wins": 4,
+        "wins": 8,
         "losses": 6,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4446,7 +4446,7 @@
       "league": "NCAAMB",
       "team": "St. John's Red Storm",
       "stats": {
-        "wins": 9,
+        "wins": 12,
         "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4560,7 +4560,7 @@
       "league": "NCAAMB",
       "team": "UCLA Bruins",
       "stats": {
-        "wins": 6,
+        "wins": 10,
         "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4579,8 +4579,8 @@
       "league": "NCAAMB",
       "team": "UConn Huskies",
       "stats": {
-        "wins": 8,
-        "losses": 3,
+        "wins": 9,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4598,7 +4598,7 @@
       "league": "NCAAMB",
       "team": "USC Trojans",
       "stats": {
-        "wins": 10,
+        "wins": 13,
         "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4637,7 +4637,7 @@
       "team": "Villanova Wildcats",
       "stats": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4712,8 +4712,8 @@
       "league": "NCAAWB",
       "team": "Clemson Tigers",
       "stats": {
-        "wins": 11,
-        "losses": 2,
+        "wins": 12,
+        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4769,7 +4769,7 @@
       "league": "NCAAWB",
       "team": "Fairfield Stags",
       "stats": {
-        "wins": 6,
+        "wins": 10,
         "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4788,7 +4788,7 @@
       "league": "NCAAWB",
       "team": "Illinois Fighting Illini",
       "stats": {
-        "wins": 12,
+        "wins": 13,
         "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4826,8 +4826,8 @@
       "league": "NCAAWB",
       "team": "Kansas Jayhawks",
       "stats": {
-        "wins": 7,
-        "losses": 3,
+        "wins": 9,
+        "losses": 5,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -4959,7 +4959,7 @@
       "league": "NCAAWB",
       "team": "Michigan Wolverines",
       "stats": {
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -4997,8 +4997,8 @@
       "league": "NCAAWB",
       "team": "Mississippi State Bulldogs",
       "stats": {
-        "wins": 1,
-        "losses": 0,
+        "wins": 12,
+        "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5016,8 +5016,8 @@
       "league": "NCAAWB",
       "team": "Murray State Racers",
       "stats": {
-        "wins": 1,
-        "losses": 1,
+        "wins": 10,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5036,7 +5036,7 @@
       "team": "NC State Wolfpack",
       "stats": {
         "wins": 9,
-        "losses": 3,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5073,8 +5073,8 @@
       "league": "NCAAWB",
       "team": "North Carolina Tar Heels",
       "stats": {
-        "wins": 1,
-        "losses": 2,
+        "wins": 12,
+        "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5130,7 +5130,7 @@
       "league": "NCAAWB",
       "team": "Oklahoma Sooners",
       "stats": {
-        "wins": 11,
+        "wins": 12,
         "losses": 2,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -5149,7 +5149,7 @@
       "league": "NCAAWB",
       "team": "Oklahoma State Cowboys",
       "stats": {
-        "wins": 9,
+        "wins": 11,
         "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -5187,8 +5187,8 @@
       "league": "NCAAWB",
       "team": "Oregon Ducks",
       "stats": {
-        "wins": 9,
-        "losses": 3,
+        "wins": 10,
+        "losses": 4,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5225,7 +5225,7 @@
       "league": "NCAAWB",
       "team": "St. John's Red Storm",
       "stats": {
-        "wins": 10,
+        "wins": 12,
         "losses": 3,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -5244,7 +5244,7 @@
       "league": "NCAAWB",
       "team": "TCU Horned Frogs",
       "stats": {
-        "wins": 14,
+        "wins": 16,
         "losses": 1,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -5320,7 +5320,7 @@
       "league": "NCAAWB",
       "team": "UConn Huskies",
       "stats": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
@@ -5377,8 +5377,8 @@
       "league": "NCAAWB",
       "team": "Villanova Wildcats",
       "stats": {
-        "wins": 4,
-        "losses": 5,
+        "wins": 8,
+        "losses": 8,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5396,8 +5396,8 @@
       "league": "NCAAWB",
       "team": "Virginia Cavaliers",
       "stats": {
-        "wins": 4,
-        "losses": 0,
+        "wins": 9,
+        "losses": 5,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
         "ncaa_qualifier": false,
@@ -5415,7 +5415,7 @@
       "league": "NCAAWB",
       "team": "Virginia Tech Hokies",
       "stats": {
-        "wins": 13,
+        "wins": 14,
         "losses": 0,
         "reg_season_conf_champ": false,
         "conf_tourney_champ": false,
