@@ -1,72 +1,187 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "games": [
     {
-      "league": "NFL",
-      "home_team": "Detroit Lions",
-      "away_team": "New York Giants",
-      "venue": "Ford Field",
-      "time_label": "8:15 PM ET"
+      "league": "NBA",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Chicago Bulls",
+      "venue": "State Farm Arena",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Toronto Raptors",
-      "away_team": "New Orleans Pelicans",
-      "venue": "Scotiabank Arena",
-      "time_label": "7:30 PM ET"
+      "home_team": "Charlotte Hornets",
+      "away_team": "Orlando Magic",
+      "venue": "Spectrum Center",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Boston Celtics",
-      "away_team": "Cleveland Cavaliers",
-      "venue": "TD Garden",
+      "home_team": "Indiana Pacers",
+      "away_team": "Los Angeles Clippers",
+      "venue": "Gainbridge Fieldhouse",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Miami Heat",
+      "venue": "American Airlines Center",
       "time_label": "8:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Phoenix Suns",
-      "away_team": "Golden State Warriors",
-      "venue": "Footprint Center",
-      "time_label": "9:00 PM ET"
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "venue": "FedExForum",
+      "time_label": "8:00 PM ET"
     },
     {
       "league": "NBA",
-      "home_team": "Denver Nuggets",
-      "away_team": "Minnesota Timberwolves",
-      "venue": "Ball Arena",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Milwaukee Bucks",
+      "venue": "Paycom Center",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Brooklyn Nets",
+      "venue": "Moda Center",
+      "time_label": "10:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Sacramento Kings",
+      "away_team": "Philadelphia 76ers",
+      "venue": "Golden 1 Center",
+      "time_label": "10:00 PM ET"
+    },
+    {
+      "league": "NBA",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Houston Rockets",
+      "venue": "Crypto.com Arena",
       "time_label": "10:30 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "New York Islanders",
-      "away_team": "Ottawa Senators",
-      "venue": "UBS Arena"
+      "home_team": "Montreal Canadiens",
+      "away_team": "Columbus Blue Jackets",
+      "venue": "Bell Centre",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "New Jersey Devils",
-      "away_team": "Boston Bruins",
-      "venue": "Prudential Center"
+      "home_team": "Ottawa Senators",
+      "away_team": "Dallas Stars",
+      "venue": "Canadian Tire Centre",
+      "time_label": "7:00 PM ET"
     },
     {
       "league": "NHL",
-      "home_team": "Minnesota Wild",
+      "home_team": "Tampa Bay Lightning",
+      "away_team": "Nashville Predators",
+      "venue": "Benchmark International Arena",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "New York Rangers",
+      "away_team": "Detroit Red Wings",
+      "venue": "Madison Square Garden",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Pittsburgh Penguins",
+      "away_team": "Carolina Hurricanes",
+      "venue": "PPG Paints Arena",
+      "time_label": "7:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Chicago Blackhawks",
       "away_team": "Vegas Golden Knights",
-      "venue": "Xcel Energy Center"
+      "venue": "United Center",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Calgary Flames",
+      "away_team": "San Jose Sharks",
+      "venue": "Scotiabank Saddledome",
+      "time_label": "8:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Colorado Avalanche",
+      "away_team": "St. Louis Blues",
+      "venue": "Ball Arena",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Utah Mammoth",
+      "away_team": "New Jersey Devils",
+      "venue": "Delta Center",
+      "time_label": "9:00 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Seattle Kraken",
+      "away_team": "Philadelphia Flyers",
+      "venue": "Climate Pledge Arena",
+      "time_label": "9:40 PM ET"
+    },
+    {
+      "league": "NHL",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Toronto Maple Leafs",
+      "venue": "Honda Center",
+      "time_label": "10:00 PM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Hull City",
+      "away_team": "Leeds United",
+      "venue": "MKM Stadium",
+      "time_label": "2:30 PM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Brighton & Hove Albion",
+      "venue": "Tottenham Hotspur Stadium",
+      "time_label": "2:30 PM ET"
+    },
+    {
+      "league": "EPL",
+      "home_team": "Everton",
+      "away_team": "Manchester City",
+      "venue": "Hill Dickinson Stadium",
+      "time_label": "3:15 PM ET"
     },
     {
       "league": "NCAAF",
-      "home_team": "Army Black Knights",
-      "away_team": "Virginia Tech Hokies",
-      "venue": "Navy-Marine Corps Memorial Stadium",
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "East Carolina Pirates",
+      "venue": "Protective Stadium",
       "time_label": "2:00 PM ET"
     },
     {
       "league": "NCAAF",
-      "home_team": "Arizona Wildcats",
-      "away_team": "Duke Blue Devils",
-      "venue": "Snapdragon Stadium",
-      "time_label": "5:00 PM ET"
+      "home_team": "Clemson Tigers",
+      "away_team": "Oklahoma State Cowboys",
+      "venue": "Camping World Stadium",
+      "time_label": "5:30 PM ET"
+    },
+    {
+      "league": "NCAAF",
+      "home_team": "Oregon Ducks",
+      "away_team": "Houston Cougars",
+      "venue": "Alamodome",
+      "time_label": "9:00 PM ET"
     }
   ]
 }
